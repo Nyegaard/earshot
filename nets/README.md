@@ -159,6 +159,24 @@ on the pitch they sang. A third of them (whole songs and one singer) are kept as
 
 In order: `prepare.py`, `climb.py`, `earns.py`, `kept.py`, `swap.py`; `where.py` says what they need. `../round.py` makes a blind round of any takes. What landed: `landings/voice.json`, `voice-ring.json`.
 
+### A whole phrase
+
+The net hears short windows, so it can't say how a phrase swells. `line.py` measures that instead: how loud and how bright every sung vowel is, against the rest of its own phrase, for the real singer and for
+ours on the same words and notes. Neither the microphone nor the singer's own colour is in it. Four things came out:
+
+- **From syllable to syllable there was little to climb** (`follows.py`). Of three lines, the one the listener had picked by ear is the nearest to the singers (6.4; an evener one 6.9, a more uneven one 6.8). Putting right which
+  words weigh too much changes nothing on another song. A line from words and notes alone is nearer still (5.3), but only because it has no accidents in it, and singers have more of those than we do.
+- **A held note went the wrong way** (`shape.py`). Singers start it at its height and go down by 2 to 3 dB. Ours grew until it was cut. Fitted on some songs and tried on others: 6.5 off before, 1.5 after, and the words surprise the
+  recogniser less (.89 to .81).
+- **Our vowels lay further apart than theirs** (`colour.py`). "And" stuck out of every line, and "go", "you" and "her" sank away: up to 5 dB too bright or too dark at 2 to 5 kHz, nearly always the same way for all four singers.
+- **The same tone can be had in a wrong way.** Moving the resonances until the tone fitted looked best of all (3.3 dB apart to 2.3). But the recogniser that had no say was more surprised by every word (.89 to .99): the vowels had become
+  other vowels. Raising or lowering everything above 1.1 kHz leaves them alone (.89 to .90) and still helps on songs kept aside (3.2 dB apart to 2.8). That one landed.
+
+Two mistakes of my own, for whoever fits something like this: turning all vowels up at once does nothing against the phrase's own mean, so half of them have to go down; and what people do after a note has ended differed so much
+between songs that it was thrown out.
+
+`climb-4` asks the listener about both. In order: `follows.py`, `shape.py fit`, `colour.py fit`, `takes.py` (any takes, on songs kept aside). What landed: `landings/phrase.json`, `vowels.json`.
+
 ## Recordings for a net of our own
 
 | What | How much | Licence |

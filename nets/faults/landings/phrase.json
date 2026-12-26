@@ -1,0 +1,10 @@
+{
+ "landed": {
+  "kSwellOne": 1.56,
+  "kSwellInOne": 0.05,
+  "kDiesOne": 3.0,
+  "kDiesAfterOne": 0.2,
+  "kDiesInOne": 0.7
+ },
+ "about": "a held note, one line on English words; needs the six numbers ending in One in the engine"
+}

@@ -1,0 +1,8 @@
+"""takes.py <takes.json> : any takes ({"name": {number: value}} or round.py's), the first one is what they are held against, on phrases kept aside. The judges, a recogniser that has no say in any fit (surprise at the words),
+the tone, and how wrong each syllable's loudness is against the real singer's"""
+import sys; from line import *; T={k:v.get('tune',v) for k,v in json.load(open(sys.argv[1],encoding='utf8')).items()}; names=HELD[::2]; script(names,H+'/one.txt'); real=[(I[n]['file'],I[n]['a'],I[n]['long']) for n in names]
+Singers(5).run([(f'{H}/one/{i}',H+'/one.txt',ENGINE+'/shadow.exe',v) for i,v in enumerate(T.values())]); f=[[f'{H}/one/{i}/{n}.wav' for n in names] for i in range(len(T))]; J=Four(); R=J(f,names); w=J.J.w; PH=[[p['p'] for p in I[n]['ph']] for n in names]
+s=np.array([w.loss(w.lp(many(q,16000)),PH) for q in f]); X=[ltas(as_they_are(q,44100)) for q in f]; k=(mid>700)&(mid<10000); Q=[syllables(b,n) for b,n in zip(lines(real,names),names)]
+for i,n in enumerate(T):
+    d=s[i]-s[0]; O=[syllables(b,m) for b,m in zip(lines(f[i],names),names)]; q=[(r[:,0],o[:,0]) for r,o in zip(Q,O) if len(r)==len(o)>=5]; e=np.concatenate([np.abs(a-b) for a,b in q])
+    print('%-18s surprise %.3f (%+.3f%s) '%(n,s[i].mean(),d.mean(),'*' if i and abs(d.mean())>2*d.std()/len(d)**.5 else ''),' '.join('%s %.3f'%(z,np.nanmean(R[z][i])) for z in ('faults','near','vowel','vocalset','liked','heard')),' tone %.1f dB'%np.sqrt(((X[i]-X[0])[k]**2).mean()),' syllables off by %.2f dB, uneven by %.2f (people %.2f)'%(np.where(e<3,e*e/2,3*e-4.5).mean()**.5,np.mean([b.std() for _,b in q]),np.mean([a.std() for a,_ in q])))
