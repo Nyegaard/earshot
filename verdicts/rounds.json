@@ -204,6 +204,28 @@
    "heard": "'the last b was almost a but the t in the choir got just a smudge to silent', and then: 'I kind of preferred a in the choir but it needed like his a tiiiiny more clarity on the t'",
    "expected": "can't tell (60 %); see expected/climb-1.md",
    "reader": "wrong: they did tell, and named what the loop had missed. In 'mater' the t of 1 is 1.5 to 2 dB weaker above 1.5k than in the other two"
+  },
+  {
+   "file": "climb-2/blind_1_choir",
+   "takes": {
+    "1": "a bit clearer",
+    "2": "as before",
+    "3": "clearer"
+   },
+   "heard": "3 picked",
+   "expected": "not 'as before' (70 %), and rather 'clearer'; see expected/climb-2.md",
+   "reader": "right"
+  },
+  {
+   "file": "climb-2/blind_2_choir",
+   "takes": {
+    "1": "as before",
+    "2": "clearer",
+    "3": "a bit clearer"
+   },
+   "heard": "3 picked",
+   "expected": "the same take as in the first clip, or can't tell (65 %)",
+   "reader": "wrong: here 'a bit clearer' was enough. Never 'as before', so the number lies between the two, about 0.5"
   }
  ]
 }

@@ -108,6 +108,8 @@ written before any climb had finished. 24 new phrases:
   climb without t lessons. Three clips, and it happened to be take A in all three, so this is a good sign and no proof.
 - What the loop missed: the choir's t was "a smudge too silent". It had only listened to single singers, and had turned the breath after the t down
   as far as it was allowed, for no judge asked for clarity. `climb.py` now says which numbers ended at their limit: listen there first.
+  With that breath at 0.4 and 0.65 in place of 0.2 (`climb-2`) they took 0.65 in one choir clip and 0.4 in the other, so about 0.5 for a choir. One singer keeps
+  0.2, as picked: there 0.5 adds nothing the gate calls worse, but the recogniser hears 98 t's in place of 100, and 92 at 0.65.
 - None ends up at the pick itself. There are many t's without a knock, and they don't sound alike.
 - The very first climb, without lessons in the t and without a recogniser, turned the t's loudness down to the lowest it was allowed.
 

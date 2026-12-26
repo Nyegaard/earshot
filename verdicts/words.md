@@ -16,7 +16,7 @@ feeling for size, not as limits. Add a line after every listening round.
 | "hissy, as if there was noise instead of clear air" | the old voices: no overtones above 2k, so what is left there is noise | the good one has 10 dB more at 1.9-3.8k. Earshot by itself reads this as "muffled": **it does not show the hissiness** (`listen-final`) |
 | "too sharp" (picked first, then taken back) | the k and p that snap on | snap 5 to 6.6 in come, candle, copper, cup, coffee (`listen-kp`, English line) |
 | "a tad too soft" | the same k and p swelling in 10 ms, and 6 dB quieter | snap 1.7 to 3. As loud as before with the same swell (2.1 to 4) was better but not there either: "somewhere between" that and the sharp one, so about 3.5 to 4.5 |
-| "just a smudge too silent", "a tiiiiny more clarity on the t", about the take they liked best | a choir's t between two vowels ("mater") | 1.5 to 2 dB less above 1.5k than in the other two takes. It is the breath right after the t: more of that gives clarity without a click, a longer puff brings the click back, and a louder t changes nothing (`climb-1`) |
+| "just a smudge too silent", "a tiiiiny more clarity on the t", about the take they liked best | a choir's t between two vowels ("mater") | 1.5 to 2 dB less above 1.5k than in the other two takes. It is the breath right after the t: more of that gives clarity without a click, a longer puff brings the click back, and a louder t changes nothing (`climb-1`). Blind they then took 2.5 dB more in one clip and 1.2 dB more in the other, never none (`climb-2`) |
 | no difference heard | a tone 5 dB brighter for two seconds at a time | 2.7% of all loudness: ten times the t they found "by far" better (`listen-net`, net_1) |
 
 **What follows from it**

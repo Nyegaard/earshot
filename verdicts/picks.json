@@ -7,6 +7,9 @@
   {"instrument": "Evensong", "part": "what follows a t", "picked": "shorter t", "round": "listen-maraca"},
   {"instrument": "Evensong", "part": "t", "picked": "softer all over", "round": "listen-tees2", "tune": {"kSoftT": 0.0035, "kThudT": 0.27, "kLongT": 2, "kPuffT": 0.6, "kTopT": 0.6, "kUpT": 1.26, "kDarkT": 0.44, "kLoudT": 1.15, "kBackT": 0.009}},
   {"instrument": "Evensong", "part": "k and p", "picked": "softer voice and k", "round": "listen-kp3"},
+  {"instrument": "Evensong", "part": "t", "picked": "climbed, one singer", "round": "climb-1", "tune": {"kSoftT": 0.0049, "kThudT": 0.2898, "kLongT": 2.026, "kPuffT": 0.3, "kTopT": 0.8008, "kUpT": 1.1638, "kDarkT": 0.2, "kLoudT": 1.3528, "kBackT": 0.0122}},
+  {"instrument": "Evensong", "part": "t in a choir", "picked": "climbed, with the breath after it between a bit clearer and clearer", "round": "climb-2", "tune": {"kSoftT": 0.0049, "kThudT": 0.2898, "kLongT": 2.026, "kPuffT": 0.3, "kTopT": 0.8008, "kUpT": 1.1638, "kDarkT": 0.5, "kLoudT": 1.3528, "kBackT": 0.0122}},
+  {"instrument": "Evensong", "part": "the voice after a t", "picked": "nobody could tell; softer since commit 432fdcb", "round": "listen-tv"},
   {"instrument": "Throng", "part": "throat", "picked": "singer throat", "round": "throng-2"}
  ]
 }
