@@ -1,0 +1,87 @@
+# Earshot
+
+A stand-in for ears, for language models that can read but not listen. It turns a sound file into text that Claude (or another model)
+can read: what happens, when, how long, where in the spectrum, how sudden, and whether
+it can be heard at all. Give it two files and it says what is different between them. It points at things; it doesn't judge them.
+
+It was made while building singing synthesizers with Claude, so that the person doing the listening doesn't have to find words for every
+click and hiss. It knows most about voices, but the transcript works for any sound.
+
+```
+pip install git+https://github.com/Nyegaard/earshot
+hear old.wav new.wav
+```
+
+Or clone it, `pip install numpy scipy soundfile soxr` (and `matplotlib` for pictures), and start it from the folder:
+
+```
+./hear song.wav                          what is in it
+./hear song.wav@17:33                    only seconds 17 to 33
+./hear old.wav new.wav                   what is different (B against A)
+./hear old.wav new.wav --at 2.65:2.92    a close-up, both side by side, in numbers every few ms
+./hear old.wav new.wav --at 2.7 --png p.png    ... and as a picture
+./hear --key                             what the words mean
+```
+
+`--faults` (on trial) what a small net hears wrong with singing, `--brief` summary only, `--detail` colour of every event, `--all` also what is probably covered, `--json out.json` everything as data.
+In PowerShell it is `.\hear.cmd`. 16 seconds of sound take about 3 seconds, a comparison about 6.
+
+## How to read it (for Claude)
+
+1. **Compare rather than describe.** Two takes of the same thing say far more than one take alone. If there is a real recording to
+   hold ours against, do that too.
+2. **Start at WHERE**, then WHAT. WHERE says which part of all the difference sits where. WHAT says which hits, hisses, gaps and
+   notes changed, and by how much.
+3. **Don't go by SIZE alone.** A t lasts 10 ms, so a change that the listener finds "significantly better" can be 0.3% of the
+   loudness. Look at the strongest moment, and at `snap`.
+4. **Then a close-up** of one place, before any averages.
+5. `snap` is how much loudness arrives within 6 ms. Clicks, pops and knocks are high snap.
+6. SUDDEN lists moments where sound arrives at once in only one of the two: clicks, pops, a t that is too hard. Read it before WHERE.
+7. Keep in mind what is being sung or played. "A hit at 2.42 only in B" means nothing until you know that it is the c of "sanctus".
+8. Read `verdicts/words.md` before saying what the listener will think. The user's ears outrank all of it. After every listening
+   round, add what they said there and in `verdicts/rounds.json`, in their own words.
+
+## How it works
+
+- `ear.py` forty bands one ERB wide, one value per millisecond, the same bands and masking numbers as Penumbra (`Hearing.h`).
+- `notes.py` which notes sound, several at once, with vibrato.
+- `events.py` hits, hisses, breaths, tones, gaps and dips, found in five zones and on three time scales, then joined up.
+- `compare.py` lines two sounds up in time and in level, takes off what two takes of the same noise would differ by, and tells the rest.
+- `closeup.py` numbers and pictures of one moment. `text.py` the wording.
+
+- `faults.py` a small neural net that was taught eight faults of singing (`nets/faults`). Plain numpy, no torch needed.
+
+## How far to trust it
+
+Tested once, on 26 December 2026: a Claude that knew nothing of the rounds read only the text of 14 old listening rounds, and its
+answers were held against what the user had heard.
+
+- **What is different, and where:** right in 7 rounds, half right in 3, wrong in 4. Wrong twice by calling a slow change of tone
+  noticeable when the user heard nothing, once by missing swallowed consonants in a choir, once by reading "hissy" as "muffled".
+- **Which one they would like:** 5 of 9, no better than a guess. That is what `verdicts/words.md` is for.
+
+The misses led to SUDDEN, to closer pairing and to checking that "only in A" is true. In the choir round it now names the missing
+consonant, and the pop is the first line. But those rounds have been used to repair it, so only new ones can test it.
+
+It does not know words, reverb from voice, or beauty.
+
+Neural nets were tried on the same rounds, three ready-made ones and one of our own. None did better: `nets/README.md`. Our own is in here
+as `--faults`, off unless asked for. It finds 99% of made-up faults, but on real ones it points at the right place and then often calls
+the wrong take the worse one.
+
+## Checks
+
+`python tests/known.py` makes sounds whose every detail is known and checks that they are found. The parts can run
+side by side: `events gaps`, `notes ticks quiet`, `compare`.
+
+## Licence and thanks
+
+Free software: the [GNU AGPL, version 3 or later](LICENSE), like the instruments it was made for.
+
+The net in `earshot/faults.npz` learned from two collections of real singing, both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+spoiled on purpose by `nets/faults/maker.py`. Neither is included here.
+
+- [VocalSet](https://zenodo.org/records/1442513) by Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo, 2018, in the edition with
+  [Annotated VocalSet](https://zenodo.org/records/10200775) by Santiago Donaher, 2023.
+- [Larynx Microphone Singer-Songwriter Dataset](https://zenodo.org/records/20287765) by Simon Schwär, Michael Krause, Michael Fast,
+  Sebastian Rosenzweig, Frank Scherbaum and Meinard Müller, 2024.

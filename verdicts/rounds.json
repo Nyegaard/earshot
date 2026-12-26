@@ -1,0 +1,176 @@
+{
+ "about": "Old blind rounds with what the user's ears said, and what a reader of Earshot's text should therefore be able to tell. Written down before the reader's answers were seen. 'takes' numbers are the order in the blind file. 'reader' is what a fresh Claude made of the text of the FIRST version (right, half, wrong). The tool was repaired on these rounds afterwards, so they are used up as a test: only new listening rounds can test it now.",
+ "development": [
+  "listen-t",
+  "listen-lisp",
+  "listen-room"
+ ],
+ "rounds": [
+  {
+   "file": "listen-tees/blind_1_english_boat",
+   "takes": {
+    "1": "old",
+    "2": "fitted to real singers",
+    "3": "shorter"
+   },
+   "heard": "2 the worst, clickier than the old knock; 3 the best",
+   "should_tell": "the t's (hits) are what differs; 2 clicks most; 3 least",
+   "reader": "right about the sound and the worst, wrong about the best"
+  },
+  {
+   "file": "listen-tees2/blind_1_english_boat",
+   "takes": {
+    "1": "softer start",
+    "2": "c",
+    "3": "softer all over"
+   },
+   "heard": "3 the best, 'by far', 'significantly better'",
+   "should_tell": "the t's differ; 3 is the gentlest",
+   "reader": "right about the sound, wrong about the pick"
+  },
+  {
+   "file": "listen-click/blind_1_english_words",
+   "takes": {
+    "1": "soft t and voice",
+    "2": "last c",
+    "3": "soft t"
+   },
+   "heard": "2 is the old one, 'like a zippo lighter being opened'; 1 and 3 sound alike",
+   "should_tell": "2 is the odd one out and clicks; 1 and 3 nearly the same",
+   "reader": "right"
+  },
+  {
+   "file": "listen-maraca/blind_1_english_words",
+   "takes": {
+    "1": "now",
+    "2": "shorter t",
+    "3": "short t"
+   },
+   "heard": "1 has 'a very muted single shake of a maraca' after the t; 2 'significantly nicer'; 3 nice too",
+   "should_tell": "1 has the longest or loudest tss after the t; 2 the shortest",
+   "reader": "right about the sound, wrong about the pick"
+  },
+  {
+   "file": "listen-puffs/blind_1_chords_on_words",
+   "takes": {
+    "1": "after",
+    "2": "before"
+   },
+   "heard": "1 picked; 2 has sharp puffs: late hard t at word ends, bright breath in h, p, k",
+   "should_tell": "2 has louder or more sudden bright bursts",
+   "reader": "right (had guessed the order of versions)"
+  },
+  {
+   "file": "listen-net/net_1_chords_on_words_dry",
+   "takes": {
+    "1": "net",
+    "2": "none"
+   },
+   "heard": "no difference heard",
+   "should_tell": "hard to tell apart",
+   "reader": "wrong: called it noticeable"
+  },
+  {
+   "file": "listen-net/net_2_chords_on_words_context",
+   "takes": {
+    "1": "none",
+    "2": "net"
+   },
+   "heard": "no difference heard",
+   "should_tell": "hard to tell apart",
+   "reader": "wrong: called it noticeable"
+  },
+  {
+   "file": "listen-net/net_5_chords_on_words_context_strong",
+   "takes": {
+    "1": "none",
+    "2": "net at full strength"
+   },
+   "heard": "2 pops more",
+   "should_tell": "2 has more or louder hits; easy to tell apart",
+   "reader": "right"
+  },
+  {
+   "file": "listen-breath3/blind_3_english_line",
+   "takes": {
+    "1": "now",
+    "2": "one breath"
+   },
+   "heard": "could hardly tell the two apart",
+   "should_tell": "hard to tell apart",
+   "reader": "half: mildly noticeable"
+  },
+  {
+   "file": "listen-breath3/blind_1_pie_jesu",
+   "takes": {
+    "1": "now",
+    "2": "one breath"
+   },
+   "heard": "1 picked; in 2 the first P of Pie was swallowed and the e not told apart from the i",
+   "should_tell": "1 has a firmer first consonant, and a different colour (more open vowel) in some notes",
+   "reader": "half: the vowels, not the first P"
+  },
+  {
+   "file": "listen-firm/blind_1_choir_chords",
+   "takes": {
+    "1": "as before",
+    "2": "firmer consonants"
+   },
+   "heard": "2 only marginally better",
+   "should_tell": "small difference; 2 has the firmer hits",
+   "reader": "right: next to nothing"
+  },
+  {
+   "file": "listen-air/blind_2_choir_sing_ahead",
+   "takes": {
+    "1": "before",
+    "2": "now"
+   },
+   "heard": "2 picked, 'a world of difference' in C, P, T",
+   "should_tell": "2 has clearly stronger hits; a bigger difference than in listen-firm",
+   "reader": "wrong: small and random"
+  },
+  {
+   "file": "listen-air/blind_4_slow_latin",
+   "takes": {
+    "1": "now",
+    "2": "before"
+   },
+   "heard": "equally good",
+   "should_tell": "small difference, nothing that bothers",
+   "reader": "half: only the consonants"
+  },
+  {
+   "file": "listen-final/blind_1_chords_on_words",
+   "takes": {
+    "1": "new",
+    "2": "old"
+   },
+   "heard": "1 picked; 2 hissy, 'as if there was noise instead of clear air'",
+   "should_tell": "2 has more hiss or noise up high",
+   "reader": "wrong about the sound (muffled, not hissy), right about the pick"
+  },
+  {
+   "file": "listen-kp/blind_1_english_candle",
+   "takes": {
+    "1": "gentler",
+    "2": "softer start",
+    "3": "now"
+   },
+   "heard": "'first selected c but it's too sharp, a is a tad too soft and I wonder if the best is somewhere between b and c'",
+   "expected": "written before listening (expected/listen-kp.md): now the clickiest (85 %), gentler picked (60 %), softer start second, the two new ones hard to tell apart (65 %)",
+   "reader": "right that 'now' is the sharpest, and the order of all three is the order of snap. Wrong about the pick: gentler was too soft, they want something between softer start and now. Wrong that the two new ones are hard to tell apart: Earshot's SIZE between them was 0.02 %, and they heard it"
+  },
+  {
+   "file": "listen-kp/blind_2_choir_pacem",
+   "takes": {
+    "1": "now",
+    "2": "softer start",
+    "3": "gentler"
+   },
+   "heard": "nothing said about it yet",
+   "expected": "hard to tell all three apart (70 %)",
+   "reader": "open"
+  }
+ ]
+}

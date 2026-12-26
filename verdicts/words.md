@@ -1,0 +1,27 @@
+# The listener's words, and what was measured where they said them
+
+Measured with Earshot on the old clips, 26 December 2026. Numbers belong to those clips (Evensong, about -16 LUFS), so use them as a
+feeling for size, not as limits. Add a line after every listening round.
+
+| They said | What it was | In numbers |
+|---|---|---|
+| "a zippo lighter being opened", clicky | a t that arrives all at once | snap about 8 sones; the version without it 3 to 4 (`listen-click`) |
+| "by far", "significantly better" | the t that arrives most gently | snap 4.2 -> 2.1, 6-17k in the t 9 dB down; only 0.2% of all loudness (`listen-tees2`) |
+| "a very muted single shake of a maraca" | hiss that hangs on after the t | 6-17k about 10 dB more for some 36 ms than in the one they picked (`listen-maraca`) |
+| "streetSTHHHH", a lisp | no silence between s and t | shut 11 to 26 ms; after the fix 48 (`listen-t`) |
+| "a bit of a lisp at the top" | an s that is weak at the very top | 5 to 6 dB missing from 9 to 14k (`listen-lisp`) |
+| "swallowed" c of sanctus | one burst where there should be two | the k at 2.42 and the silence after it are only in the version they called "a world of difference" (`listen-air`) |
+| sharp puffs, bright breath | noise where the mouth should be shut | 1-6k 18 to 26 dB more for about 95 ms, in some ten places (`listen-puffs`) |
+| "popping" | one moment, all over the spectrum | 14.9 sones against 1.3 at 5.0 s (`listen-net`, net_5) |
+| "hissy, as if there was noise instead of clear air" | the old voices: no overtones above 2k, so what is left there is noise | the good one has 10 dB more at 1.9-3.8k. Earshot by itself reads this as "muffled": **it does not show the hissiness** (`listen-final`) |
+| "too sharp" (picked first, then taken back) | the k and p that snap on | snap 5 to 6.6 in come, candle, copper, cup, coffee (`listen-kp`, English line) |
+| "a tad too soft" | the same k and p swelling in 10 ms, and 6 dB quieter | snap 1.7 to 3. As loud as before with the same swell (2.1 to 4) was better but not there either: "somewhere between" that and the sharp one, so about 3.5 to 4.5 |
+| no difference heard | a tone 5 dB brighter for two seconds at a time | 2.7% of all loudness: ten times the t they found "by far" better (`listen-net`, net_1) |
+
+**What follows from it**
+
+- This listener hears *when and how suddenly* far better than *how bright*. Weigh SUDDEN, snap, gaps and tails above SIZE.
+- With t's they took the gentler or shorter one in all four rounds about it (click, maraca, tees, tees2). Whoever reads only the numbers
+  tends to like the crisper one. But a t has to be there: a missing silence or a missing burst is "swallowed" or a "lisp".
+- That does not go for k and p (`listen-kp`): the gentlest was too soft. A k is a harder sound than a t, and they want to hear it: less snap, but not little.
+- "No difference" was said about clips played one after the other. With takes in sync they hear more.

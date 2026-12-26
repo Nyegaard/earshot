@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "earshot"
+version = "0.1.0"
+description = "Turns a sound file into text a language model can read: what happens, when, how sudden, and what differs between two takes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "soundfile>=0.12", "soxr>=0.3"]
+
+[project.optional-dependencies]
+pictures = ["matplotlib>=3.8"]
+
+[project.scripts]
+hear = "earshot.__main__:main"
+
+[tool.setuptools]
+packages = ["earshot"]
+package-data = { earshot = ["*.npz"] }
