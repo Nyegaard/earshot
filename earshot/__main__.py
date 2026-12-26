@@ -20,8 +20,13 @@ def main():
     p.add_argument('--png', help='write a picture here'); p.add_argument('--detail', action='store_true', help='colour of every event too'); p.add_argument('--all', action='store_true', help='also what is probably not heard')
     p.add_argument('--brief', action='store_true', help='only the summary'); p.add_argument('--json', help='write everything here as well'); p.add_argument('--key', action='store_true', help='what the words mean')
     p.add_argument('--faults', action='store_true', help='for singing: what a small net hears wrong with it. Lists small things that nobody hears too')
+    p.add_argument('--gate', action='store_true', help='two folders with the same phrases, sung by the old and the new version: BETTER, SAME, WORSE or UNSURE, and an exit code')
     o = p.parse_args()
     if o.key or not o.files: print(text.KEY); return
+    if o.gate:
+        from . import gate
+        if len(o.files) != 2 or not all(map(os.path.isdir, o.files)): sys.exit('--gate takes two folders, the old one first')
+        sys.exit(gate.main(*o.files))
     from .events import Scene
     if len(o.files) == 2:
         from . import compare; compare.main([part(f) for f in o.files], o); return

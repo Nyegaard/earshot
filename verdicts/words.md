@@ -16,6 +16,7 @@ feeling for size, not as limits. Add a line after every listening round.
 | "hissy, as if there was noise instead of clear air" | the old voices: no overtones above 2k, so what is left there is noise | the good one has 10 dB more at 1.9-3.8k. Earshot by itself reads this as "muffled": **it does not show the hissiness** (`listen-final`) |
 | "too sharp" (picked first, then taken back) | the k and p that snap on | snap 5 to 6.6 in come, candle, copper, cup, coffee (`listen-kp`, English line) |
 | "a tad too soft" | the same k and p swelling in 10 ms, and 6 dB quieter | snap 1.7 to 3. As loud as before with the same swell (2.1 to 4) was better but not there either: "somewhere between" that and the sharp one, so about 3.5 to 4.5 |
+| "just a smudge too silent", "a tiiiiny more clarity on the t", about the take they liked best | a choir's t between two vowels ("mater") | 1.5 to 2 dB less above 1.5k than in the other two takes. It is the breath right after the t: more of that gives clarity without a click, a longer puff brings the click back, and a louder t changes nothing (`climb-1`) |
 | no difference heard | a tone 5 dB brighter for two seconds at a time | 2.7% of all loudness: ten times the t they found "by far" better (`listen-net`, net_1) |
 
 **What follows from it**
@@ -23,5 +24,6 @@ feeling for size, not as limits. Add a line after every listening round.
 - This listener hears *when and how suddenly* far better than *how bright*. Weigh SUDDEN, snap, gaps and tails above SIZE.
 - With t's they took the gentler or shorter one in all four rounds about it (click, maraca, tees, tees2). Whoever reads only the numbers
   tends to like the crisper one. But a t has to be there: a missing silence or a missing burst is "swallowed" or a "lisp".
+- **Alone and in a choir are two things** (`climb-1`): the same t was the best one from one singer and slightly too weak from many. Whatever is improved on one voice has to be heard in a choir too.
 - That does not go for k and p (`listen-kp`): the gentlest was too soft. A k is a harder sound than a t, and they want to hear it: less snap, but not little.
 - "No difference" was said about clips played one after the other. With takes in sync they hear more.

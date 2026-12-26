@@ -20,6 +20,7 @@ Or clone it, `pip install numpy scipy soundfile soxr` (and `matplotlib` for pict
 ./hear old.wav new.wav                   what is different (B against A)
 ./hear old.wav new.wav --at 2.65:2.92    a close-up, both side by side, in numbers every few ms
 ./hear old.wav new.wav --at 2.7 --png p.png    ... and as a picture
+./hear old_folder new_folder --gate      a test for a script: BETTER, SAME, WORSE or UNSURE
 ./hear --key                             what the words mean
 ```
 
@@ -50,6 +51,7 @@ In PowerShell it is `.\hear.cmd`. 16 seconds of sound take about 3 seconds, a co
 - `closeup.py` numbers and pictures of one moment. `text.py` the wording.
 
 - `faults.py` a small neural net that was taught eight faults of singing (`nets/faults`). Plain numpy, no torch needed.
+- `gate.py` that net as a test with a verdict, over a folder of phrases.
 
 ## How far to trust it
 
@@ -69,10 +71,32 @@ Neural nets were tried on the same rounds, three ready-made ones and one of our 
 is in here as `--faults`, for singing. It puts the fault in the right take in 8 of 9 old rounds and names it right in 3. It also lists small
 things that nobody hears, so it is off unless asked for: read it next to SUDDEN, and believe it most where the two agree.
 
+## Improving a voice with nobody listening
+
+`./hear old_folder new_folder --gate` takes every wav that is in both folders: the same words, notes and dice, sung by the old and the new
+version. Exit code 0 for BETTER and SAME, 1 for WORSE, 2 for UNSURE. Use 24 phrases or more. For singing only.
+
+1. **Keep a second test that the thing still does its job.** A loop that only knew faults ended with a voice that sang almost no t: what
+   isn't there can't be wrong. With a speech recogniser as second judge it kept them. That is a code test suite too: no bugs, *and* it works.
+2. **UNSURE is not a pass.** Sing more phrases, or keep the old one. In 3,200 trials with something changed (choices from some fifty
+   phrases) none came out the wrong way round, and small faults came out UNSURE. With nothing changed it says UNSURE more often than SAME.
+3. **It knows eight faults, not beauty.** It can take a voice away from what was turned down before. The listener chooses between what is left.
+4. **A pick is true in its surroundings.** A take can win because of something else that was wrong that day. So every pick in
+   `verdicts/picks.json` is provisional, and `python verdicts/provisional.py` lists those whose surroundings have changed since.
+   Then ask again: the pick against what it beat, as everything sounds today.
+5. "Vowels lie towards the throat the listener picked" is a direction, learned from one instrument. It is never counted, for nobody has said
+   how far to go.
+
+6. **Give the loop every kind of phrase the instrument is for**, and look at the numbers it left at their limit. A loop that only heard single
+   singers made a t that was a touch too weak in a choir.
+
+It works: started from a t they had turned down, a loop found one in three minutes that the listener took over their own earlier pick, blind
+(three clips so far). How, and what it missed: `nets/README.md`.
+
 ## Checks
 
 `python tests/known.py` makes sounds whose every detail is known and checks that they are found. The parts can run
-side by side: `events gaps`, `notes ticks quiet`, `compare`.
+side by side: `events gaps`, `notes ticks quiet`, `compare`, `gate`.
 
 ## Licence and thanks
 

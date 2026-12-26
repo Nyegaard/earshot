@@ -1,0 +1,26 @@
+"""climb_round.py <engine.exe> <out folder> <climb folder> <climb folder> : a blind round. The t the listener picked against two that a loop found by itself. The order is not printed.
+climb_round.py <engine.exe> <out folder> <climb folder> : the round after it. They took the loop's t, but in the choir it needed "a tiiiiny more clarity": the same t with more of the breath behind it, in two steps.
+The loop had turned that breath (kDarkT) down as far as it was allowed. Louder (kLoudT) does nothing for a choir, a longer puff brings the click back."""
+import sys, os, json, subprocess, random, numpy as np, soundfile as sf; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..')); from earshot import ear; from consonants import T0
+exe,out=os.path.abspath(sys.argv[1]),os.path.abspath(sys.argv[2]); L=[json.load(open(p+'/landed.json'))['landed'] for p in sys.argv[3:5]]; TAKES={'your pick':T0,'climbed':L[0],'climbed, never taught a t':L[1]} if len(L)>1 else {n:dict(L[0],kDarkT=d) for n,d in (('as before',L[0]['kDarkT']),('a bit clearer',.4),('clearer',.65))}; ROUND=os.path.basename(out); AHEAD=.32; os.makedirs(out+'/raw',exist_ok=True)
+B=.42; LINES=[
+ ('blind_1_man','climb-man-1','Him','two little turtles tiptoe into town to tell a tale'.split(),'two lit tle tur tles tip toe in to town to tell a tale'.split(),[(50,1),(54,.5),(52,.5),(50,1),(47,.5),(50,1),(52,1),(54,.5),(55,.5),(57,1.5),(55,.5),(54,1),(52,.5),(50,2.5)],['solo 0','knob hands 2'],0),
+ ('blind_2_woman','climb-woman-1','Her','tonight the water will glitter until the tender light returns'.split(),'to night the wa ter will glit ter un til the ten der light re turns'.split(),[(62,.5),(67,1.5),(66,.5),(64,1),(62,.5),(64,.5),(66,1),(67,.5),(69,.5),(71,1.5),(69,.5),(67,1),(66,.5),(64,1),(66,.5),(67,2.5)],['solo 2.4','knob hands 2'],0),
+ ('blind_3_choir','climb-choir-1','Choir','mater eterna tibi cantate'.split(),'ma ter e ter na ti bi can ta te'.split(),[(c,2) for c in ((50,57,65),(50,58,65),(48,57,65),(48,55,64),(45,57,64),(46,58,65),(46,55,62),(45,57,64),(48,57,65),(50,57,66))],['latin'],1)]
+CH=[(50,57,65),(50,58,65),(48,57,65),(48,55,64),(45,57,64),(46,58,65),(46,55,62),(45,57,64),(48,57,65),(50,57,66)]
+if len(L)<2: LINES=[('blind_1_choir','climb-choir-2','Choir, the same words')+LINES[2][3:],('blind_2_choir','climb-choir-3','Choir, new words','tota mater cantate tibi eterna'.split(),'to ta ma ter can ta te ti bi e ter na'.split(),[(c,2) for c in CH[4:7]+CH[:9]],['latin'],1)]
+rnd=random.SystemRandom(); ans=[]; clips=[]
+for f,id,title,words,sy,notes,extra,choir in LINES:
+    assert len(sy)==len(notes); t=.12; I=['text '+' '.join(words)]+[x for x in extra]+['knob space 0.25','knob air 0.15','knob lowcut 60','knob ahead 1']; at=[]
+    for k,(key,d) in enumerate(notes):
+        d*=B if not choir else .55; keys=key if choir else (key,); nxt=notes[k+1][0] if k+1<len(notes) else None; nxt=(nxt if choir else (nxt,)) if nxt else (); at.append(round(t+AHEAD,2))
+        for q in keys: I+=[f'on {t:.4f} {q} 0.72',f'off {t+d-(.006 if q in nxt else -.004):.4f} {q}']
+        t+=d
+    long=round(t+AHEAD+1.3,1); X={}
+    for n,v in TAKES.items():
+        d=f"{out}/raw/{list(TAKES).index(n)}"; os.makedirs(d,exist_ok=True); open(d+'/tune.txt','w').write('\n'.join(f'{a} {b:.6g}' for a,b in v.items())+'\n'); open(d+'/s.txt','w').write('\n'.join([f'item {f}']+I+[f'long {long}','stereo'])+'\n'); r=subprocess.run([exe,d+'/s.txt',d,'0/1','--set','volume=-16'],env=dict(os.environ,EV_TUNE=d+'/tune.txt'),capture_output=True,text=True); assert r.returncode==0,r.stderr
+        x,sr=sf.read(f'{d}/{f}.wav',always_2d=True); x=x[:int(long*sr)]; X[n]=np.pad(x,((0,int(long*sr)-len(x)),(0,0)))
+    loud={n:float(np.max(ear.lufs(x.T)) if np.ndim(ear.lufs(x.T)) else ear.lufs(x.T)) for n,x in X.items()}; g=min(-20,min(l-20*np.log10(np.abs(X[n]).max()/.85) for n,l in loud.items())); X={n:x*10**((g-loud[n])/20) for n,x in X.items()}; o=list(X); rnd.shuffle(o); ans.append(f + ': '+', '.join(f'{k+1} {n.replace(",",";")}' for k,n in enumerate(o)))
+    gap=np.zeros((sr,2)); sf.write(f'{out}/{f}.wav',np.concatenate([y for k,n in enumerate(o) for y in ([gap] if k else [])+[X[n]]]),sr,subtype='PCM_24')
+    half=len(sy)//2; clips.append(dict(file=f,id=id,title=title,ask='Which t do you like best?' if len(L)>1 else 'Which t is clear enough, and no more?',hint='A line you have not heard, full of t’s. “Can’t tell” is a real answer.' if not choir else 'Slow chords. Listen to the t in “mater”, “eterna” and “cantate”.',words=' '.join(sy),at=at,parts=[[0,half//2],[half//2+1,half],[half+1,len(sy)-1]]))
+open(out+'/answers.txt','w',encoding='utf8').write('\n'.join(ans)+'\n'); json.dump(dict(round=ROUND,**{'is':{'as before':'The t you liked in the last round, unchanged','a bit clearer':'The same t with a little more breath right after it','clearer':'The same t with a bit more breath still'} if len(L)<2 else {'your pick':'The t you picked, as it is in Evensong now','climbed':'Found by a loop with nobody listening, starting from the t with the knock','climbed; never taught a t':'The same kind of loop, but its judge never had a lesson about a t'}},clips=clips),open(out+'/takes.json','w',encoding='utf8'),indent=1,ensure_ascii=False); print('made',len(clips),'clips, loudness evened by',{n:round(max(loud.values())-l,1) for n,l in loud.items()})

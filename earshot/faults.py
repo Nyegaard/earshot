@@ -46,7 +46,10 @@ class Faults:
         if len(x) < 4410 or not np.any(x): return np.zeros((8, max(1, len(x) // HOP)), np.float32)
         norm = lambda z, n: np.maximum(0, z * w[n + '.g'][:, None] + w[n + '.o'][:, None]); z = _conv(_see(x), w['i.weight'], w['i.bias'])
         for k, d in enumerate((1, 2, 4, 8, 16, 32, 1, 2, 4, 8)): z = z + _conv(norm(_conv(norm(z, f'b.{k}.n'), w[f'b.{k}.a.weight'], w[f'b.{k}.a.bias'], d), f'b.{k}.m'), w[f'b.{k}.b.weight'], w[f'b.{k}.b.bias'])
-        return 1 / (1 + np.exp(-_conv(norm(z, 'n'), w['o.weight'], w['o.bias'])))
+        o = _conv(norm(z, 'n'), w['o.weight'], w['o.bias']); s.liked = None
+        if len(o) > len(NAMES):                                              # a ninth answer: how far a sung vowel lies in the direction the listener picked. The mean while there is sound
+            e = np.add.reduceat(x ** 2, np.arange(0, len(x), HOP)); e = np.convolve(e, np.ones(10), 'full')[9:][:o.shape[1]]; on = np.flatnonzero(e > e.max() * 1e-3); s.liked = float(o[8, on[on < o.shape[1]]].mean())
+        return 1 / (1 + np.exp(-o[:len(NAMES)]))
 
 
 def moments(p, least=.12, apart=30):
@@ -70,9 +73,10 @@ def tell(x, rate, start=0., most=6):
 
 def differ(xa, xb, rate, lag=None, start=0., most=6):
     """lines about what is more in one of two. lag: ms that B is late, one value per ms of A"""
-    F = Faults(); a, b = F(xa, rate), F(xb, rate); ta = np.arange(a.shape[1]) * HOP / R; late = 0 if lag is None else np.interp(ta * 1000, np.arange(len(lag)), lag) / 1000
+    F = Faults(); a = F(xa, rate); la = F.liked; b = F(xb, rate); lb = F.liked; ta = np.arange(a.shape[1]) * HOP / R; late = 0 if lag is None else np.interp(ta * 1000, np.arange(len(lag)), lag) / 1000
     b_ = np.stack([np.interp(ta + late, np.arange(b.shape[1]) * HOP / R, q) for q in b]); wide = lambda p: np.max([np.roll(p, k, 1) for k in range(-4, 5)], 0); ma, mb = a.mean(1), b.mean(1); d = (mb - ma) / F.usual; out = []
     for i in np.argsort(-np.abs(d)):
         up = d[i] > 0; more, less = (b_[i], wide(a)[i]) if up else (a[i], wide(b_)[i]); w = moments(more - less, .08)
         if abs(d[i]) > .02 and w: out.append(f"  {NAMES[i]:9s} more in {'B' if up else 'A'}   {100 * ma[i]:.2f} / {100 * mb[i]:.2f}   at " + ' '.join(f'{ta[k] + start:.2f} ({100 * a[i, max(0, k - 4):k + 5].max():.0f}/{100 * b_[i, max(0, k - 4):k + 5].max():.0f})' for k, _ in w[:most]) + (f' .. x{len(w)}' if len(w) > most else ''))
+    if la is not None and abs(lb - la) > .15: out.append(f"  vowels: {'B' if lb > la else 'A'} lies {abs(lb - la):.1f} further towards the throat the listener picked (1 = the step they picked; learned from Throng's vowels only)")
     return out

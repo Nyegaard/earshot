@@ -171,6 +171,39 @@
    "heard": "nothing said about it yet",
    "expected": "hard to tell all three apart (70 %)",
    "reader": "open"
+  },
+  {
+   "file": "climb-1/blind_1_man",
+   "takes": {
+    "1": "climbed",
+    "2": "climbed, never taught a t",
+    "3": "your pick"
+   },
+   "heard": "1 picked",
+   "expected": "your pick wins, barely (55 %); see expected/climb-1.md",
+   "reader": "wrong: they took the t that a loop found with nobody listening over their own earlier pick"
+  },
+  {
+   "file": "climb-1/blind_2_woman",
+   "takes": {
+    "1": "climbed",
+    "2": "climbed, never taught a t",
+    "3": "your pick"
+   },
+   "heard": "1 picked",
+   "expected": "your pick wins, barely (55 %); see expected/climb-1.md",
+   "reader": "wrong in the same way"
+  },
+  {
+   "file": "climb-1/blind_3_choir",
+   "takes": {
+    "1": "climbed",
+    "2": "climbed, never taught a t",
+    "3": "your pick"
+   },
+   "heard": "'the last b was almost a but the t in the choir got just a smudge to silent', and then: 'I kind of preferred a in the choir but it needed like his a tiiiiny more clarity on the t'",
+   "expected": "can't tell (60 %); see expected/climb-1.md",
+   "reader": "wrong: they did tell, and named what the loop had missed. In 'mater' the t of 1 is 1.5 to 2 dB weaker above 1.5k than in the other two"
   }
  ]
 }

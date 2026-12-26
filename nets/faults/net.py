@@ -30,4 +30,4 @@ class Net(nn.Module):
         for b in s.b: k=b.key(z); K.append(k); z=z+b.b(k)
         h=torch.relu(s.n(z)); return torch.cat(K+[h],1),s.o(h)
 def load(path,dev='cuda'):
-    w=torch.load(path,weights_only=True,map_location=dev); m=Net(e=w['i.weight'].shape[0]-192).to(dev); m.load_state_dict(w); return m.eval()
+    w=torch.load(path,weights_only=True,map_location=dev); m=Net(e=w['i.weight'].shape[0]-192,k=w['o.weight'].shape[0]).to(dev); m.load_state_dict(w); return m.eval()

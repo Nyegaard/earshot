@@ -57,8 +57,64 @@ Be careful with it all the same:
   only softer, and this listener *likes* softer.
 - It has now been looked at on all of these rounds. Only new ones can test it.
 
+### A like, next to the faults
+
+The faults had no word for what the listener picked in `throng-2`: a throat narrowed the way singers do it. Inside, the net saw it. `taste.py`
+learns it from comparisons ("this one rather than that one"), from 70 phrases that Throng sang with six throats, and writes it in as a ninth
+answer. The faults don't change by it.
+
+| Which throat is the picked one, 26 December 2026 | Right |
+|---|---|
+| New phrases, the same two singers, picked against scanned / against one with the mouth opened too | 10 of 10 / 10 of 10 |
+| Learned from one singer, asked about a choir | 89 % / 94 % |
+| Learned from the man, asked about the woman, and the other way round | **54 % and 46 %** / 86 % and 100 % |
+| The clips the listener really heard, `throng-2` | 4 of 4, also when it had only met one of the two singers |
+| `throng-1`, where they leaned towards the scanned one | 3 of 4 |
+
+So it knows this throat in these singers. For a stranger, scanned against picked is a coin flip. It goes the right way step by step (half the narrowing gets
+0.6 of the way), but it doesn't know where to stop.
+
+### A test, and a loop that climbs with nobody listening
+
+`gate_exam.py` asks `hear --gate` about versions whose answer is known, 40 choices of phrases each, a singer that was in no lesson:
+
+| Phrases | Right | UNSURE | Wrong way round |
+|---|---|---|---|
+| 6 | 77 % | 23 % | 0 |
+| 12 | 82 % | 18 % | 0 |
+| 24 | 86 % | 14 % | 0 |
+| 48 | 87 % | 13 % | 0 |
+
+A light switch in the k at a third of its strength stays UNSURE at any number. Its first version called swallowed consonants an
+improvement, because a consonant that is gone doesn't click. Now a swallowed one counts double; that was set after seeing the mistake, on these same phrases.
+The net that never had a t lesson still gets the swallowed ones the wrong way round.
+
+`climb.py` starts from Evensong's t with the knock and turns nine numbers, 20 rounds of 10, two to three minutes. `landed.py` was
+written before any climb had finished. 24 new phrases:
+
+| | Faults together | From the pick (1 = the start) | t's a recogniser hears |
+|---|---|---|---|
+| The start | 3.34 | 1.00 | 86 |
+| **The listener's pick** | 1.26 | 0 | 105 |
+| Net that never had a t lesson, three climbs | 2.00, 2.57, 2.19 | 0.73, 0.79, 0.64 | 102, 99, 102 |
+| Net with t lessons | 1.15 | 0.67 | 104 |
+| ... without the recogniser | 1.14 | 0.76 | 95 |
+
+- Every climb gets rid of a good part of the knock. Without t lessons it takes 37 to 64 % of the way that the listener's pick took.
+- The judge in this table did have t lessons, from this very pick, so a hair better than the pick could have meant that they learned the judge.
+  **The blind round says no** (`climb_round.py`, `climb-1`: the pick, the fourth row, and the first climb without t lessons). The listener took the
+  loop's t over their own pick for the man and the woman, and preferred it in the choir too, though they first gave that one to the
+  climb without t lessons. Three clips, and it happened to be take A in all three, so this is a good sign and no proof.
+- What the loop missed: the choir's t was "a smudge too silent". It had only listened to single singers, and had turned the breath after the t down
+  as far as it was allowed, for no judge asked for clarity. `climb.py` now says which numbers ended at their limit: listen there first.
+- None ends up at the pick itself. There are many t's without a knock, and they don't sound alike.
+- The very first climb, without lessons in the t and without a recogniser, turned the t's loudness down to the lowest it was allowed.
+
+`context.py` asks whether the best t depends on what is around it: 16 t's among the old s and k and among the new. The order is the same (1.00),
+and so is the best one. So the net does not have the listener's problem of one fault colouring another. It can't stand in for them there either: they hear the whole.
+
 In order: `train.py`, `consonants.py`, `implant.py`, `pairs_exam.py`, `exam.py`, `lofo.py`, `strict.py`, `rounds_test.py`, `export.py`. `polish.py` is the ordinary
-training it was compared with. `consonants.py` needs Evensong built with `EV_TUNE`.
+training it was compared with. Then `vowels.py`, `taste.py`, `export.py`, `gate_exam.py`, `climb.py`, `landed.py`, `context.py`. `consonants.py` needs Evensong built with `EV_TUNE`.
 
 - `rounds.py` the pairs, for testing the next one. `cdpam_rounds.py`, `mida_rounds.py`, `mida_words.py` the tests; clips come from
   `tests/make_blind.py`. `mida.py a.wav "question"` asks MiDashengLM something.

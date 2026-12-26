@@ -1,5 +1,5 @@
 """Sounds whose every detail is known: does the ear find it, in the right place, at the right size, and does it keep quiet about the rest?
-known.py [part ..]   parts: events gaps notes ticks quiet compare"""
+known.py [part ..]   parts: events gaps notes ticks quiet compare gate"""
 import os, sys; sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]
 import numpy as np, synth
 from synth import *
@@ -52,6 +52,13 @@ def compare():
     d = D(shut=.06); G = [(p, q) for p, q in d.pairs([g for g in d.A.gaps if g['dur'] < .1], [g for g in d.B.gaps if g['dur'] < .1], .05)[0] if q['dur'] > 1.5 * p['dur']]; check('silences 46 ms longer, found', len(G), 5, 0); check('... by ms', np.median([q['dur'] - p['dur'] for p, q in G]) * 1e3 if G else None, 46, 4)
     d = D(late=.03); check('30 ms late from the fourth on', np.median(d.lag[4000:]), 30, 3); check('... and on time before', np.median(d.lag[:3000]), 0, 2); check('... which is no other difference: %', d.size, 0, .08); d = D(e=3); s = d.spots(); truth('brighter vowel: the biggest place is above 1 kHz, more, in a vowel', bool(s) and s[0]['lo'] > 700 and s[0]['dB'] > 0 and min(abs(s[0]['t'] - .2 - 1.15 * k) for k in range(5)) < .3, s and {k: round(v, 2) for k, v in s[0].items()})
 
+def gate():
+    """the verdict of --gate on made-up strengths, and the liked direction stays out of the faults"""
+    from earshot import gate as G, faults; g = np.random.default_rng(4); a = g.gamma(2, .3, (40, 8)); wob = lambda s: g.normal(0, s, a.shape); up = lambda k, x: np.eye(8)[k] * x; v = lambda b: G.judge(a, b)[0]
+    for what, b, want in (('nothing but dice', a + wob(.02), 'SAME'), ('more click', a + wob(.1) + up(0, .4), 'WORSE'), ('less click', a + wob(.1) - up(0, .4), 'BETTER'), ('less click, because the consonants are gone', a + wob(.1) - up(0, .2) + up(6, .3), 'WORSE'),
+                          ('less click for more hiss', a + wob(.05) - up(0, .3) + up(2, .3), 'UNSURE'), ('dice too wild to tell', a + wob(1.5), 'UNSURE')): r = v(b); truth(f'{what}: {want}', r == want, r)
+    F = faults.Faults(); p = F(noise(1.5, 200, 8000) * .1, 48000); truth('eight faults, and a ninth answer next to them', len(p) == 8 and F.liked is not None, f'{len(p)}, {F.liked:.1f}')
+
 if __name__ == '__main__':
-    for p in sys.argv[1:] or ('events', 'gaps', 'notes', 'ticks', 'quiet', 'compare'): print(p); globals()[p]()
+    for p in sys.argv[1:] or ('events', 'gaps', 'notes', 'ticks', 'quiet', 'compare', 'gate'): print(p); globals()[p]()
     print('ALL GOOD' if not bad else f'{bad} WRONG'); sys.exit(bad > 0)

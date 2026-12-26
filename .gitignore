@@ -10,3 +10,4 @@ nets/cdpam-src/
 *.pt
 # sound stays out: clips belong to the project they came from
 *.wav
+rounds/
