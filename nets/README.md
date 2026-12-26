@@ -124,6 +124,36 @@ training it was compared with. Then `vowels.py`, `taste.py`, `export.py`, `gate_
 - The two models themselves are not in the repo: MiDashengLM goes in `midasheng/` (huggingface.co/mispeech/midashenglm-7b-0804-4bit-bnb,
   6.2 GB, Apache 2.0), CDPAM's wheel unpacked in `cdpam-src/x/` (pypi.org/project/cdpam, 98 MB, MIT). Nothing in Earshot needs them.
 
+### A voice, not a consonant: the big climb
+
+`faults/voice/`: two Claude sessions with a few hours, nobody listening, and all of Evensong's voice to turn. It sings the same 408 phrases as real singers do (Larynx, CC BY),
+on the pitch they sang. A third of them (whole songs and one singer) are kept aside and only looked at in the end. What we learned, in the order it went wrong:
+
+- **Ask the judges about old verdicts first.** Against 18 picks about consonants: the fault net 17 right (it learned from them, so no proof), distance to the nearest sounds by people 14,
+  how surely a recogniser hears the consonant 10, a person-or-synth line through the net's thoughts 5, a recogniser's inner layers 5. The two obvious ideas would have climbed the wrong way.
+- **Silence is not a room.** Half of the "clicks" the net heard in our t's were the empty silence before them. Ours now get the recordings' own background before anybody compares.
+- **A microphone is not a voice.** One fixed tone curve, learned on three singers and tried on the fourth, brought ours closer to people than all numbers together (1.65 to 1.55; people are at 1.28). VocalSet's 20
+  singers, from another room, found it further away. It was the microphone. It is now taken out, and distance to people then gets only 11 of the 18 right: part of what it "knew" about consonants was dullness.
+- **What is safe can't be heard.** Every agreed change at the end of its safe range, together: .01 to .9 % of the loudness. So `space.py` goes far outside.
+- **Judges can be bought.** The first wide climb looked splendid (all four judges, 11 to 20 % difference). Three quarters of its gain was a darker sound, 7 dB less at 2 to 3k. Now every candidate is brought back to
+  today's tone before it is judged, and straying costs.
+- **Keep a judge out of it.** The second one held on the phrases kept aside, but the words surprised a recogniser that had no say (1.07 against .90, people .91). `earns.py` puts every number back, one at a
+  time: a single one of 28 had done all of it. Without it, and without 12 that earned nothing, the words are clearer than before.
+
+| 150 phrases kept aside | today | climbed | people |
+|---|---|---|---|
+| faults around t k p s | 1.66 | 1.54 | 1.92 |
+| distance to Larynx's singers | 1.56 | 1.50 | 1.28 |
+| distance to VocalSet's vowels | 1.31 | 1.27 | |
+| like the throats they picked in Throng | -3.1 | -2.3 | |
+| surprise at the words (no say) | .89 | .86 | .91 (another set) |
+
+- The rest of the distance is mostly not in these numbers. `swap.py` puts one property at a time from the real recording into ours: pitch, breath and loudness change nothing (1.68 to 1.74, 1.69 without a swap),
+  each sound's own tone nearly everything (1.49, and 1.37 with its movement), and that is mostly the singer's own colour. A real singer whom the judge never heard is at 1.31 for vowels, ours at 1.56.
+- More ring in the throat splits the judges: the listener's taste wants it, Larynx's singers don't have it. That is a question for ears, so it became the third take of `climb-3`.
+
+In order: `prepare.py`, `climb.py`, `earns.py`, `kept.py`, `swap.py`; `where.py` says what they need. `../round.py` makes a blind round of any takes. What landed: `landings/voice.json`, `voice-ring.json`.
+
 ## Recordings for a net of our own
 
 | What | How much | Licence |

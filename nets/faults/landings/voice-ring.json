@@ -1,0 +1,21 @@
+{
+ "landed": {
+  "kWide1": 0.5,
+  "kWide2": 0.581,
+  "kWideOpen": 0.6339,
+  "kWide4": 5.6438,
+  "kWide5": -27.3417,
+  "kHigher": 0.1705,
+  "kSwell": 5.0746,
+  "kRunsOut": 4.3926,
+  "kShutMore": -0.6099,
+  "kInto": 4.6573,
+  "kJawBack": 0.3967,
+  "kOpenJaw": 0.5759,
+  "kGoes": 0.3146,
+  "kRdMore": 0.0932,
+  "kNoiseTimes": 1.6,
+  "kRows": 1,
+  "kRingMore": 0.8
+ }
+}
