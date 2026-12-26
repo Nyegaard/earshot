@@ -14,12 +14,20 @@ class Ears(nn.Module):
         a=torch.stft(x,1024,HOP,window=s.wa,center=True,pad_mode='constant',return_complex=True); a=torch.einsum('kf,bft->bkt',s.A,a.real**2+a.imag**2)/s.wa.pow(2).sum()
         b=torch.stft(x,256,HOP//2,160,window=s.wb,center=True,pad_mode='constant',return_complex=True); b=torch.einsum('kf,bft->bkt',s.B,b.real**2+b.imag**2)/s.wb.pow(2).sum()
         T=min(a.shape[2],b.shape[2]//2); b=torch.cat([b[:,:,0:2*T:2],b[:,:,1:2*T:2]],1); return torch.log10(torch.cat([a[:,:,:T],b],1)+1e-10)*.5+2.5
-class Block(nn.Module):
-    def __init__(s,c,d): super().__init__(); s.n=nn.BatchNorm1d(c); s.a=nn.Conv1d(c,c,3,padding=d,dilation=d); s.m=nn.BatchNorm1d(c); s.b=nn.Conv1d(c,c,1)
-    def forward(s,x): return x+s.b(torch.relu(s.m(s.a(torch.relu(s.n(x))))))
+class Block(nn.Module):                                                 # e: extra channels that a block may write to, but does not listen to unless it is taught to
+    def __init__(s,c,d,e=0): super().__init__(); s.n=nn.BatchNorm1d(c+e); s.a=nn.Conv1d(c+e,c,3,padding=d,dilation=d); s.m=nn.BatchNorm1d(c); s.b=nn.Conv1d(c,c+e,1)
+    def key(s,x): return torch.relu(s.m(s.a(torch.relu(s.n(x)))))
+    def forward(s,x): return x+s.b(s.key(x))
 class Net(nn.Module):
-    def __init__(s,c=192,k=8): super().__init__(); s.ears=Ears(); s.i=nn.Conv1d(112,c,5,padding=2); s.b=nn.ModuleList([Block(c,d) for d in (1,2,4,8,16,32,1,2,4,8)]); s.n=nn.BatchNorm1d(c); s.o=nn.Conv1d(c,k,1); nn.init.constant_(s.o.bias,-4)
+    def __init__(s,c=192,k=8,e=0): super().__init__(); s.ears=Ears(); s.i=nn.Conv1d(112,c+e,5,padding=2); s.b=nn.ModuleList([Block(c,d,e) for d in (1,2,4,8,16,32,1,2,4,8)]); s.n=nn.BatchNorm1d(c+e); s.o=nn.Conv1d(c+e,k,1); nn.init.constant_(s.o.bias,-4)
     def forward(s,x):
         z=s.i(s.ears(x))
         for b in s.b: z=b(z)
         return s.o(torch.relu(s.n(z)))
+    def thoughts(s,x):
+        "what every block has in mind [B, 10*192+192, steps], and the answer"
+        z=s.i(s.ears(x)); K=[]
+        for b in s.b: k=b.key(z); K.append(k); z=z+b.b(k)
+        h=torch.relu(s.n(z)); return torch.cat(K+[h],1),s.o(h)
+def load(path,dev='cuda'):
+    w=torch.load(path,weights_only=True,map_location=dev); m=Net(e=w['i.weight'].shape[0]-192).to(dev); m.load_state_dict(w); return m.eval()

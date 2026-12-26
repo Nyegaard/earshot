@@ -23,7 +23,7 @@ Or clone it, `pip install numpy scipy soundfile soxr` (and `matplotlib` for pict
 ./hear --key                             what the words mean
 ```
 
-`--faults` (on trial) what a small net hears wrong with singing, `--brief` summary only, `--detail` colour of every event, `--all` also what is probably covered, `--json out.json` everything as data.
+`--faults` what a small net hears wrong with singing, `--brief` summary only, `--detail` colour of every event, `--all` also what is probably covered, `--json out.json` everything as data.
 In PowerShell it is `.\hear.cmd`. 16 seconds of sound take about 3 seconds, a comparison about 6.
 
 ## How to read it (for Claude)
@@ -65,9 +65,9 @@ consonant, and the pop is the first line. But those rounds have been used to rep
 
 It does not know words, reverb from voice, or beauty.
 
-Neural nets were tried on the same rounds, three ready-made ones and one of our own. None did better: `nets/README.md`. Our own is in here
-as `--faults`, off unless asked for. It finds 99% of made-up faults, but on real ones it points at the right place and then often calls
-the wrong take the worse one.
+Neural nets were tried on the same rounds, three ready-made ones and one of our own: `nets/README.md`. The ready-made ones didn't help. Our own
+is in here as `--faults`, for singing. It puts the fault in the right take in 8 of 9 old rounds and names it right in 3. It also lists small
+things that nobody hears, so it is off unless asked for: read it next to SUDDEN, and believe it most where the two agree.
 
 ## Checks
 
@@ -79,7 +79,7 @@ side by side: `events gaps`, `notes ticks quiet`, `compare`.
 Free software: the [GNU AGPL, version 3 or later](LICENSE), like the instruments it was made for.
 
 The net in `earshot/faults.npz` learned from two collections of real singing, both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
-spoiled on purpose by `nets/faults/maker.py`. Neither is included here.
+spoiled on purpose by `nets/faults/maker.py`, and from our own synthetic singer. Neither collection is included here.
 
 - [VocalSet](https://zenodo.org/records/1442513) by Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo, 2018, in the edition with
   [Annotated VocalSet](https://zenodo.org/records/10200775) by Santiago Donaher, 2023.

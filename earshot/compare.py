@@ -146,7 +146,7 @@ def report(D, ia, ib, na, nb, o=None):
     if J: out += ['', 'SUDDEN (loudness that arrives at once in only one of them, sones: A / B)'] + [f"  {t + s0:7.3f}  {(f if not mine else g):.1f} / {(g if not mine else f):.1f}" for _, t, f, g, mine in J[:8 if most < 20 else 40]] + ([f'  .. and {len(J) - 8} more; in all {sum(j[4] == 0 for j in J)} more sudden in A, {sum(j[4] == 1 for j in J)} in B'] if len(J) > 8 and most < 20 else [])
     if o is not None and o.faults:
         W = faults.differ(A.x.mean(0), B.x.mean(0), ear.SR, D.lag, s0)
-        out += ['', 'FAULTS (on trial: trust the places, not which one is the worse. A / B: mean strength, and at each place 0..100)'] + (W or ['  no more in one than in the other'])
+        out += ['', 'FAULTS (for singing. A / B: mean strength, and at each place 0..100. Lists small things nobody hears too, `swallowed` most of all)'] + (W or ['  no more in one than in the other'])
     out += ['', 'WHERE (share of all that differs)']
     if not S: out.append('  nowhere')
     for k, (where, region, way, g) in enumerate(sorted(rows, key=lambda r: -weight(r[3]) * (.35 if r[2] == 'both' else 1))[:most]):

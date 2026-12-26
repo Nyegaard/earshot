@@ -19,7 +19,7 @@ def main():
     p.add_argument('--at', help='a close-up of one moment, seconds: 2.45, or 2.3:2.8. Numbers every few ms, and with --png a picture')
     p.add_argument('--png', help='write a picture here'); p.add_argument('--detail', action='store_true', help='colour of every event too'); p.add_argument('--all', action='store_true', help='also what is probably not heard')
     p.add_argument('--brief', action='store_true', help='only the summary'); p.add_argument('--json', help='write everything here as well'); p.add_argument('--key', action='store_true', help='what the words mean')
-    p.add_argument('--faults', action='store_true', help='on trial: what a small net hears wrong with singing. Trust the places, not which of two takes is the worse')
+    p.add_argument('--faults', action='store_true', help='for singing: what a small net hears wrong with it. Lists small things that nobody hears too')
     o = p.parse_args()
     if o.key or not o.files: print(text.KEY); return
     from .events import Scene

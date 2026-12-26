@@ -1,6 +1,6 @@
 """exam.py <net.pt> .. [folder of synthetic singing it never learned from]
 One fault at a time on singers it never heard. Is more of it heard in the spoiled one, is the right fault named, and does the strength follow?"""
-import sys, torch, songs, maker; from net import Net
+import sys, torch, songs, maker; from net import load
 @torch.no_grad()
 def exam(m,src,k=6,by_strength=False):
     m.eval(); s=torch.get_rng_state(); g=torch.cuda.get_rng_state(); torch.manual_seed(7); C=torch.zeros(8,8); hit=torch.zeros(8,2); false=[]; rows=[]
@@ -18,5 +18,5 @@ if __name__=='__main__':
     nets=[a for a in sys.argv[1:] if a.endswith('.pt')]; syn=[a for a in sys.argv[1:] if not a.endswith('.pt')]; S={'people':songs.load(True)[:3]}
     if syn: S['synthetic']=songs.load_synth(syn[0])[:3]
     for n in nets:
-        m=Net().cuda(); m.load_state_dict(torch.load(n,weights_only=True))
+        m=load(n)
         for k,src in S.items(): h,C,r=exam(m,src,12,True); print(f'{n[-9:]} {k:9s} found {float(h[:,1].sum()/h[:,0].sum()):.3f} named {float(C.diag().sum()/C.sum()):.2f} |',' '.join(f'{f[:5]} {float(a[1]/max(1,a[0])):.2f}/{float(C[i,i]/max(1,C[i].sum())):.2f}/{r[i]:.2f}' for i,(f,a) in enumerate(zip(maker.FAULTS,h))),flush=True)
