@@ -89,7 +89,8 @@ A light switch in the k at a third of its strength stays UNSURE at any number. I
 improvement, because a consonant that is gone doesn't click. Now a swallowed one counts double; that was set after seeing the mistake, on these same phrases.
 The net that never had a t lesson still gets the swallowed ones the wrong way round.
 
-`climb.py` starts from Evensong's t with the knock and turns nine numbers, 20 rounds of 10, two to three minutes. `landed.py` was
+`climb.py` starts from Evensong's t with the knock and turns nine numbers, 20 rounds of 10, two to three minutes (`landings/` has where they ended,
+`all3` is the one the listener took). `landed.py` was
 written before any climb had finished. 24 new phrases:
 
 | | Faults together | From the pick (1 = the start) | t's a recogniser hears |
