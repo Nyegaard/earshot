@@ -226,6 +226,39 @@
    "heard": "3 picked",
    "expected": "the same take as in the first clip, or can't tell (65 %)",
    "reader": "wrong: here 'a bit clearer' was enough. Never 'as before', so the number lies between the two, about 0.5"
+  },
+  {
+   "file": "climb-3/blind_1_man",
+   "takes": {
+    "1": "climbed",
+    "2": "today",
+    "3": "climbed with ring"
+   },
+   "heard": "'I prefer a but c is also good. They're both like good icecream and both make b sound a lot worse. Very interesting.' 1 picked",
+   "expected": "climbed with ring (45 %); see expected/climb-3.md",
+   "reader": "wrong about the pick, right that both would beat today. Today was .6 dB quieter than the pick (a fault in round.py, mended since)"
+  },
+  {
+   "file": "climb-3/blind_2_woman",
+   "takes": {
+    "1": "climbed",
+    "2": "today",
+    "3": "climbed with ring"
+   },
+   "heard": "'Her also a'. 1 picked",
+   "expected": "climbed with ring (40 %); see expected/climb-3.md",
+   "reader": "wrong about the pick. Loudness within .1 dB here"
+  },
+  {
+   "file": "climb-3/blind_3_choir",
+   "takes": {
+    "1": "climbed with ring",
+    "2": "climbed",
+    "3": "today"
+   },
+   "heard": "'Slow Latin first picked c but I think b is the one, I think b is 1-2db lower and that fooled me first'. 2 picked",
+   "expected": "today (40 %); see expected/climb-3.md",
+   "reader": "wrong: the climbed voice holds in a choir too. They were right about the loudness: today was .6 dB louder, and they took the quieter one"
   }
  ]
 }

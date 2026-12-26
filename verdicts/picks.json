@@ -10,6 +10,7 @@
   {"instrument": "Evensong", "part": "t", "picked": "climbed, one singer", "round": "climb-1", "tune": {"kSoftT": 0.0049, "kThudT": 0.2898, "kLongT": 2.026, "kPuffT": 0.3, "kTopT": 0.8008, "kUpT": 1.1638, "kDarkT": 0.2, "kLoudT": 1.3528, "kBackT": 0.0122}},
   {"instrument": "Evensong", "part": "t in a choir", "picked": "climbed, with the breath after it between a bit clearer and clearer", "round": "climb-2", "tune": {"kSoftT": 0.0049, "kThudT": 0.2898, "kLongT": 2.026, "kPuffT": 0.3, "kTopT": 0.8008, "kUpT": 1.1638, "kDarkT": 0.5, "kLoudT": 1.3528, "kBackT": 0.0122}},
   {"instrument": "Evensong", "part": "the voice after a t", "picked": "nobody could tell; softer since commit 432fdcb", "round": "listen-tv"},
-  {"instrument": "Throng", "part": "throat", "picked": "singer throat", "round": "throng-2"}
+  {"instrument": "Throng", "part": "throat", "picked": "singer throat", "round": "throng-2"},
+  {"instrument": "Evensong", "part": "the voice itself", "picked": "climbed, one singer and choir", "round": "climb-3", "tune": {"kWide1": 0.5, "kWide2": 0.581, "kWideOpen": 0.6339, "kWide4": 5.6438, "kWide5": -27.3417, "kHigher": 0.1705, "kSwell": 5.0746, "kRunsOut": 4.3926, "kShutMore": -0.6099, "kInto": 4.6573, "kJawBack": 0.3967, "kOpenJaw": 0.5759, "kGoes": 0.3146, "kRdMore": 0.0932, "kNoiseTimes": 1.6}}
  ]
 }

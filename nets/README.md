@@ -151,6 +151,11 @@ on the pitch they sang. A third of them (whole songs and one singer) are kept as
 - The rest of the distance is mostly not in these numbers. `swap.py` puts one property at a time from the real recording into ours: pitch, breath and loudness change nothing (1.68 to 1.74, 1.69 without a swap),
   each sound's own tone nearly everything (1.49, and 1.37 with its movement), and that is mostly the singer's own colour. A real singer whom the judge never heard is at 1.31 for vowels, ours at 1.56.
 - More ring in the throat splits the judges: the listener's taste wants it, Larynx's singers don't have it. That is a question for ears, so it became the third take of `climb-3`.
+- **The blind round** (`climb-3`: today, climbed, climbed with ring): the climbed voice picked for him, for her and for a slow Latin choir. "They're both like good icecream and both make b sound a lot worse", b being
+  today's. The ring was good too, but lost all three times. So the judges were right about better than today, distance to people was right about the ring, and the taste learned from another instrument was wrong
+  about it. My own guess, written down before, was wrong in all three.
+- They also heard that one choir take was louder. True: `round.py` evened the loudest moment and not the whole take, so today's choir was .6 dB louder and today's man .6 dB quieter than the pick. Mended. For her it was
+  within .1 dB, and in the choir they took the quieter one.
 
 In order: `prepare.py`, `climb.py`, `earns.py`, `kept.py`, `swap.py`; `where.py` says what they need. `../round.py` makes a blind round of any takes. What landed: `landings/voice.json`, `voice-ring.json`.
 
