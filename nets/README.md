@@ -205,7 +205,20 @@ How it moves (drift, how a note begins, vibrato across a step) is fitted apart f
 - **Two runs must not share a folder.** A check that ran beside the end of a fit read half of the other's files. The numbers looked fine.
 
 In order: `cut.py`, `people.py`, `panel.py`, `ears.py`, `feel.py` (every number alone), `effects.py`, `solve.py` (all together), `earns.py`, `compare.py`, `ring.py`, `ringfit.py`, `levels.py`. The singer is any program that takes
-`lines.tsv` and `jobs.tsv`, named in `SUNG_EXE`. The blind round is still to come.
+`lines.tsv` and `jobs.tsv`, named in `SUNG_EXE`.
+
+**The blind round** (`throng-climb`), in two parts so that every pick answers one question:
+
+| | him | her | choir |
+|---|---|---|---|
+| today's movement or the new one | new | new | new, on second thoughts, "BUT the vibrato feels too in sync still" |
+| today's tone, the new one, or that with more ring | with ring: "a new clarity that is awesome" | new tone, without the ring | with ring |
+
+- So movement and tone held everywhere, and the ring for him and for the choir. My guesses were right in five of six; the choir's ring I had put second.
+- **Closer to people lost once.** Side pockets 7 mm deeper brought her nearest to the measured women at 3.6 to 5k, and took 5 dB off at 2.5 to 6k. She was picked without them. The choir's pick had them, and nobody has heard that choir without.
+- **A soloist's vibrato is not a chorister's.** Everything was fitted on soloists. `together.py` asks the Choral Singing Dataset (16 singers with a microphone each; CC BY-NC, so it is only measured, never trained on): the middle singer swings 12
+  cents, most of them 9 to 16, the deepest 30, where the middle soloist of VocalSet swings 55 (men) to 80 (women) in a line. And everybody swings on their own: four of them together keep .56 of one singer's swing, where chance alone gives .50, and only a little more
+  right after a step (.60). It is one amateur choir and three slow pieces.
 
 ## Recordings for a net of our own
 
