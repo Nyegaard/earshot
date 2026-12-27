@@ -1,0 +1,4 @@
+# listen-openhim, 27 December 2026 (written before the user listened)
+The user picked the plugin as it is now over everything picked since, for him and for her, but called the other one more open. Measured: the new one is 2 to 5 dB louder above 2.5 kHz early in the line, but its last note is 4 to 5 dB quieter and 8 to 12 dB darker above 600 Hz, because of the notes that ease off.
+Takes, him and her: the plugin now / the open sound with notes that swell and hold as now / the open sound with notes that ease off half as much.
+Expected: the open sound with the old line, for both (70 %); easing half 15 %, now 15 %. They should hear it brighter and clearer than now, with an ending that stays as full. If they pick now again, it is the open sound itself (ring, vowels, air or the louder s t f) and not the line.

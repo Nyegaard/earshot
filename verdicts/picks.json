@@ -20,6 +20,7 @@
    {"instrument": "Throng", "part": "tone, one man and a choir of men", "picked": "new tone with ring", "round": "throng-climb", "tune": {"iX": 0.141, "iY": 0.267, "eX": 0.131, "skewHer": 0.05, "aX": 0.552, "sizeHer": 1.05, "skewHim": 0.45, "throat": 1.0, "behindHim": 0.06, "himI": -1.25, "himE": 1.17, "himA": -2.84, "himO": 1.51, "himU": 1.41, "himY": 0.08, "himOe": 1.34, "himEh": -0.83, "himOh": -0.66, "herI": 5.4, "herE": -0.7, "herA": -5.11, "herO": -0.34, "herU": 0.75, "herY": 3.07, "herOe": -0.52, "herEh": -2.91, "herOh": -2.72}},
    {"instrument": "Throng", "part": "vibrato of a choir", "picked": "as deep as one voice alone", "round": "throng-choir", "tune": {}},
    {"instrument": "Throng", "part": "her throat, alone", "picked": "as before, but with more body wished for", "round": "throng-choir", "tune": {}},
-   {"instrument": "Throng", "part": "her throat, in a choir", "picked": "side pockets 7 mm deeper (one clip, 1 dB)", "round": "throng-choir", "tune": {}}
+   {"instrument": "Throng", "part": "her throat, in a choir", "picked": "side pockets 7 mm deeper (one clip, 1 dB)", "round": "throng-choir", "tune": {}},
+   {"instrument": "Throng", "part": "her throat, alone", "picked": "as before, folds with more body", "round": "throng-body", "tune": {"aX": 0.55, "iX": 0.14, "iY": 0.27, "eX": 0.13, "modest": 0.5, "paces": 0.15, "lagHer": 0.45, "skewHer": -0.194, "behindHer": 0.369, "swingHer": 0.673, "zipHer": 0.714, "herA": -4.71, "herE": -0.75, "herI": 5.27, "herO": 0.44, "herU": 0.43, "herY": 2.85, "herOe": -0.16, "herEh": -2.73, "herOh": -2.13}}
  ]
 }

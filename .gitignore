@@ -8,6 +8,8 @@ nets/.venv/
 nets/midasheng/
 nets/cdpam-src/
 *.pt
+# but not our own nets: they took hours and nobody else has them
+!nets/faults/*.pt
 # sound stays out: clips belong to the project they came from
 *.wav
 rounds/

@@ -224,6 +224,8 @@ In order: `cut.py`, `people.py`, `panel.py`, `ears.py`, `feel.py` (every number 
   twelve men with a deeper vibrato, and it did not come back. So the measure explained the complaint and was wrong about the cure.
 - **Body and clarity are two things.** Her voice with the deeper pockets lost again, five of five, for its missing 3 to 6 dB at 2.6 to 5.2k. But they heard "a hint of more body" in it: half a dB at 150 to 350 Hz. The new voices beat the plugin
   from before the climb.
+- **So she got both** (`throng-body`): gentler folds with 1.9 dB more at the bottom and the same clarity, picked in three of four. That moved her a little away from the measured women, who have less down there. People are where a climb
+  starts, not where it has to end. What landed: `landings/throng.json`.
 
 ## Recordings for a net of our own
 

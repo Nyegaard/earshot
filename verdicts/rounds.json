@@ -173,6 +173,157 @@
    "reader": "open"
   },
   {
+   "file": "listen-kp2/blind_1_english_candle",
+   "takes": {
+    "1": "three quarters",
+    "2": "halfway",
+    "3": "last time's B"
+   },
+   "heard": "'I wonder if all three has a zippo-ish thing in the K sound, or like a light switch being flicked?' Then: 'the KCopper KCup of KCoffee where the first two just randomly having a cadence that gives it the light switch vibe'. No pick",
+   "expected": "halfway picked (55 %); see expected/listen-kp2.md",
+   "reader": "wrong: no pick, and a fault nobody had looked for, because all three takes share it. It was in the voice after the k, not in the k"
+  },
+  {
+   "file": "listen-kp2/blind_2_english_kings",
+   "takes": {
+    "1": "last time's B",
+    "2": "halfway",
+    "3": "three quarters"
+   },
+   "heard": "nothing said about this line by itself",
+   "expected": "halfway picked (55 %); see expected/listen-kp2.md",
+   "reader": "open"
+  },
+  {
+   "file": "throng-1/blind_1_him_slow_vowels",
+   "takes": {
+    "1": "scanned",
+    "2": "four matched",
+    "3": "all matched"
+   },
+   "heard": "'I am leaning towards those that where as scanned according to the test page but I think I know why - they sound a bit more open, like if they have some overtones or flow or something that sounds more right?' Said about the round as a whole, after seeing the answers",
+   "expected": "all matched picked (half sure); see expected/throng-1.md",
+   "reader": "wrong about the pick. Had even written that the scanned eh is 'boxier', where they hear 'more open'"
+  },
+  {
+   "file": "throng-1/blind_2_her_line",
+   "takes": {
+    "1": "now (matched)",
+    "2": "before (scanned)"
+   },
+   "heard": "'I am leaning towards those that where as scanned according to the test page but I think I know why - they sound a bit more open, like if they have some overtones or flow or something that sounds more right?' Said about the round as a whole, after seeing the answers",
+   "expected": "now picked (two in three), because it is rounder, darker and less nasal",
+   "reader": "right that the ah is what differs and that the new one is darker, wrong about the pick: they took the brighter, more open one. The reason was written down as the main doubt: the matched vowels are further from trained singers at 1.2 to 2 kHz"
+  },
+  {
+   "file": "throng-1/blind_3_the_choir",
+   "takes": {
+    "1": "now (matched)",
+    "2": "before (scanned)"
+   },
+   "heard": "'The choir really is a lot harder to pick up these things.' No pick",
+   "expected": "can't tell (45 %), else now",
+   "reader": "right: hardly any difference to them"
+  },
+  {
+   "file": "throng-1/blind_4_monks",
+   "takes": {
+    "1": "now (matched)",
+    "2": "before (scanned)"
+   },
+   "heard": "'I am leaning towards those that where as scanned according to the test page but I think I know why - they sound a bit more open, like if they have some overtones or flow or something that sounds more right?' Said about the round as a whole, after seeing the answers. Nothing about this clip by itself",
+   "expected": "before picked, barely more than a coin flip, because now is brighter in the first chord",
+   "reader": "the pick fits the lean, but the reason does not: 'brighter is the wrong direction' is not true of vowels"
+  },
+  {
+   "file": "listen-kp3/blind_1_english_candle",
+   "takes": {
+    "1": "halfway",
+    "2": "softer voice",
+    "3": "softer voice and k"
+   },
+   "heard": "'I choose c and b respectively which was the most softened for both': 3",
+   "expected": "softer voice and k picked (55 %); see expected/listen-kp3.md",
+   "reader": "right about the pick. Not told which one has the light switch"
+  },
+  {
+   "file": "listen-kp3/blind_2_english_kings",
+   "takes": {
+    "1": "softer voice",
+    "2": "softer voice and k",
+    "3": "halfway"
+   },
+   "heard": "'I choose c and b respectively which was the most softened for both': 2",
+   "expected": "softer voice and k picked (55 %); see expected/listen-kp3.md",
+   "reader": "right about the pick. Not told which one has the light switch"
+  },
+  {
+   "file": "throng-2/blind_1_him_vowels",
+   "takes": {
+    "1": "singer throat and open mouth",
+    "2": "scanned",
+    "3": "singer throat"
+   },
+   "heard": "Picks in one line: 'C a B B - for choir first picked c but went back to b'. This clip: 3",
+   "expected": "throat and open mouth picked (50 %); see expected/throng-2.md",
+   "reader": "wrong about the pick. Earshot called this one nearly the same as scanned (0.9% of all loudness, nearly all of it in the ah), and they still took it"
+  },
+  {
+   "file": "throng-2/blind_2_him_line",
+   "takes": {
+    "1": "singer throat",
+    "2": "singer throat and open mouth",
+    "3": "scanned"
+   },
+   "heard": "Picks in one line: 'C a B B - for choir first picked c but went back to b'. This clip: 1",
+   "expected": "throat and open mouth picked (45 %); see expected/throng-2.md",
+   "reader": "wrong about the pick: more open mouths on top of the throat was one step too far"
+  },
+  {
+   "file": "throng-2/blind_3_her_line",
+   "takes": {
+    "1": "scanned",
+    "2": "singer throat",
+    "3": "singer throat and open mouth"
+   },
+   "heard": "Picks in one line: 'C a B B - for choir first picked c but went back to b'. This clip: 2",
+   "expected": "singer throat picked (45 %); see expected/throng-2.md",
+   "reader": "right about the pick. The reason, that with both her shine above 2.5k is weakest, was not confirmed by their words"
+  },
+  {
+   "file": "throng-2/blind_4_choir",
+   "takes": {
+    "1": "singer throat and open mouth",
+    "2": "singer throat",
+    "3": "scanned"
+   },
+   "heard": "Picks in one line: 'C a B B - for choir first picked c but went back to b'. This clip: 2, after first picking 3",
+   "expected": "can't tell (60 %); see expected/throng-2.md",
+   "reader": "wrong: they did pick, though they wavered between it and scanned. 1.1% of all loudness differs"
+  },
+  {
+   "file": "listen-tv/blind_1_english_teapots",
+   "takes": {
+    "1": "now",
+    "2": "softer voice",
+    "3": "softest voice"
+   },
+   "heard": "'Hmmmmm im having a very hard time discerning these to be honest hehe' (said about both). No pick",
+   "expected": "see expected/listen-tv.md",
+   "reader": "wrong: expected softest voice to be picked (50 %)"
+  },
+  {
+   "file": "listen-tv/blind_2_english_boat",
+   "takes": {
+    "1": "now",
+    "2": "softer voice",
+    "3": "softest voice"
+   },
+   "heard": "'Hmmmmm im having a very hard time discerning these to be honest hehe' (said about both). No pick",
+   "expected": "see expected/listen-tv.md",
+   "reader": "half: same pick as in teapots, or can't tell (65 % together)"
+  },
+  {
    "file": "climb-1/blind_1_man",
    "takes": {
     "1": "climbed",
@@ -228,6 +379,28 @@
    "reader": "wrong: here 'a bit clearer' was enough. Never 'as before', so the number lies between the two, about 0.5"
   },
   {
+   "file": "listen-rows/blind_1_choir_town",
+   "takes": {
+    "1": "now",
+    "2": "soft rows",
+    "3": "soft and clearer"
+   },
+   "heard": "'the last blind was really hard to tell between the three samples' (said about both). No pick",
+   "expected": "see expected/listen-rows.md",
+   "reader": "right that now and soft rows can't be told apart (65 %); wrong that the clearer t or the softer one would be picked if anything was"
+  },
+  {
+   "file": "listen-rows/blind_2_small_candle",
+   "takes": {
+    "1": "soft rows",
+    "2": "soft and clearer",
+    "3": "now"
+   },
+   "heard": "'the last blind was really hard to tell between the three samples' (said about both). No pick",
+   "expected": "see expected/listen-rows.md",
+   "reader": "right that now and soft rows can't be told apart (65 %); wrong that the clearer t or the softer one would be picked if anything was"
+  },
+  {
    "file": "climb-3/blind_1_man",
    "takes": {
     "1": "climbed",
@@ -260,10 +433,43 @@
    "expected": "today (40 %); see expected/climb-3.md",
    "reader": "wrong: the climbed voice holds in a choir too. They were right about the loudness: today was .6 dB louder, and they took the quieter one"
   },
+  {"file": "listen-vowels/blind_1_solo_moon", "takes": {"1": "now", "2": "holds", "3": "slides"}, "heard": "picked 3: 'first one c'", "expected": "see expected/listen-vowels.md", "reader": "right that now would lose; wrong between the new ones (holds 35 %, slides 30 %)"},
+  {"file": "listen-vowels/blind_2_choir_day", "takes": {"1": "holds", "2": "slides", "3": "now"}, "heard": "picked 2: 'it's actually b BUT the now sounds weird but it's perfect on a. But b is the one, it should just have the now from a'", "expected": "see expected/listen-vowels.md", "reader": "wrong: holds before slides (60 %). Right about the direction. Did not see that the word 'now' would stand out by itself"},
+  {"file": "listen-vowels/blind_3_choir_latin", "takes": {"1": "around", "2": "now", "3": "loose"}, "heard": "'tricky ... having a hard time noticing the difference even with headphones'; then 'a has a lower male voice that comes in and is actually really nice'. All three: the r of kyrie 'sounds like the mouth is open in a weird O like shape'", "expected": "see expected/listen-vowels.md", "reader": "right: can't tell (45 %), a faint liking for around. Missed the English r in all takes"},
+  {"file": "listen-vowels/blind_4_solo_sea", "takes": {"1": "very uneven", "2": "now", "3": "uneven"}, "heard": "picked 3: 'c but should probably be between b and c. A is too loud on the words it brings up'", "expected": "see expected/listen-vowels.md", "reader": "right (40 %), and right about how very uneven goes wrong; but uneven, as far as real singers go, is already a little much"},
+  {"file": "listen-r/blind_1_choir_kyrie", "takes": {"1": "tapped r", "2": "now", "3": "firmer tapped r"}, "heard": "'The r is good in kyrie on a and c, but there's something a bit off after the mi-, more so in a then c, like a tiny wosh'", "expected": "see expected/listen-r.md", "reader": "right that both taps beat now, no pick between them. Missed the s"},
+  {"file": "listen-s/blind_1_choir_kyrie", "takes": {"1": "s as it is", "2": "softer s", "3": "shorter s"}, "heard": "picked 2; 'neither file has the same issue as the first one ... it's like the mise has a db increase on the old one'", "expected": "see expected/listen-s.md", "reader": "right (55 %). They also heard that the old voice swells 1.9 dB on 'mi', which I had not looked for"},
+  {"file": "listen-final/blind_1_solo_sea", "takes": {"1": "after", "2": "before"}, "heard": "picked 1 ('a on all'); 'some parts of a could potentially use some overtones up high but it's like a tradeoff - the b samples sound a lot more tts and crispness sounds alluring, but a sounds a lot more natural'", "expected": "see expected/listen-final.md", "reader": "right in all three; wrong about the complaint: overtones, not t's or too much weight"},
+  {"file": "listen-final/blind_2_choir_day", "takes": {"1": "after", "2": "before"}, "heard": "picked 1 ('a on all'); 'some parts of a could potentially use some overtones up high but it's like a tradeoff - the b samples sound a lot more tts and crispness sounds alluring, but a sounds a lot more natural'", "expected": "see expected/listen-final.md", "reader": "right in all three; wrong about the complaint: overtones, not t's or too much weight"},
+  {"file": "listen-final/blind_3_choir_kyrie", "takes": {"1": "after", "2": "before"}, "heard": "picked 1 ('a on all'); 'some parts of a could potentially use some overtones up high but it's like a tradeoff - the b samples sound a lot more tts and crispness sounds alluring, but a sounds a lot more natural'", "expected": "see expected/listen-final.md", "reader": "right in all three; wrong about the complaint: overtones, not t's or too much weight"},
+  {"file": "listen-ring/blind_1_solo_sea", "takes": {"1": "now", "2": "ring .3", "3": "ring .15"}, "heard": "picked the .3 take in all three ('Three first; b b c')", "expected": "see expected/listen-ring.md", "reader": "right (.3 expected, 45 %)"},
+  {"file": "listen-ring/blind_2_choir_day", "takes": {"1": "now", "2": "ring .3", "3": "ring .15"}, "heard": "picked the .3 take in all three ('Three first; b b c')", "expected": "see expected/listen-ring.md", "reader": "half: .15 or .3 expected"},
+  {"file": "listen-ring/blind_3_choir_kyrie", "takes": {"1": "now", "2": "ring .15", "3": "ring .3"}, "heard": "picked the .3 take in all three ('Three first; b b c')", "expected": "see expected/listen-ring.md", "reader": "wrong: now or .15 expected, because the choir with full ring had lost; they want the shine in slow Latin too, up to a limit"},
+  {"file": "listen-crisp/blind_1_him", "takes": {"1": "ring .3", "2": "climb-4 pick", "3": "ring .3 and shelf"}, "heard": "picked 3 ('Him brighter I went c')", "expected": "see expected/listen-crisp.md", "reader": "right (shelf expected, 50 %)"},
+  {"file": "listen-crisp/blind_2_her", "takes": {"1": "ring .3 and shelf", "2": "ring .3", "3": "climb-4 pick"}, "heard": "picked 1 ('her a')", "expected": "see expected/listen-crisp.md", "reader": "right (shelf expected, 40 %, level with ring)"},
   {"file": "climb-4/blind_1_him", "takes": {"1": "eases", "2": "today", "3": "eases and vowels"}, "heard": "'Him a line > c, I went a lot back of forth here. But it sounds better all in all, perhapsnit could use a touch more crisp at the top to open it somehow'. 3 picked", "expected": "eases and vowels (45 %); see expected/climb-4.md", "reader": "right"},
   {"file": "climb-4/blind_2_her", "takes": {"1": "eases and vowels", "2": "eases", "3": "today"}, "heard": "'Her a, same feedback on some crisp would be nice'. 1 picked", "expected": "eases and vowels (45 %); see expected/climb-4.md", "reader": "right. They had been told by then what they had picked for him, though not which letter it was here, so this counts for less"},
   {"file": "climb-4-choir/blind_3_choir", "takes": {"1": "all vowels", "2": "dark vowels", "3": "today"}, "heard": "'Choir I went b but this took like 30 listens. It's very close but once you notice it's nicer and worth doing.' 2 picked", "expected": "can't tell (40 %), dark vowels (35 %); see expected/climb-4.md", "reader": "half: hard to tell, as expected, but told apart in the end, and the second guess was the pick. They knew what both solo picks were, not which letter was which"},
+  {"file": "listen-between/blind_3_words", "takes": {"1": "open and softer s", "2": "half way", "3": "open top"}, "heard": "picked 2 ('Him inbetween I ended up on b'); and about all takes: 'still the stars are soft, the are there has a weird O like sound in it'", "expected": "see expected/listen-between.md", "reader": "wrong: open and softer s expected (45 %), half way second (35 %). 'Between b and c' meant just that; nobody expected the vowel of 'are'"},
+  {"file": "listen-are/blind_3_words", "takes": {"1": "r now", "2": "softest r (jaw .8 open)", "3": "softer r (jaw .5 open)"}, "heard": "picked 1, 'but it's not the right one. The r might be better in b or c but the e now gets a fleshy sound as if the tounge gets in the way a bit somehow and that threw me off'", "expected": "see expected/listen-are.md", "reader": "wrong: softer r expected (50 %). The jaw was opened and the tongue left where it was"},
   {"file": "climb-5-words/blind_3_words", "takes": {"1": "ring", "2": "crisp consonants", "3": "open top"}, "heard": "'Him softer, I selected c but I think maybe it should be between b and c'. 3 picked. The half way take of listen-between was then the one", "expected": "crisp consonants (45 %), open top only 15 %; see expected/climb-5.md", "reader": "wrong: a singer who opens up in the vowels too was liked more than crisp consonants alone"},
+  {"file": "listen-choirair/english/blind_3_choir", "takes": {"1": "air 5 dB", "2": "ring", "3": "some air 2.5 dB"}, "heard": "picked 3: 'Brighter choir, initially picked a but I think c is the best one'", "expected": "see expected/listen-choirair.md", "reader": "right (2.5 dB expected, 45 %)"},
+  {"file": "listen-choirair/latin/blind_3_choir", "takes": {"1": "some air 2.5 dB", "2": "ring", "3": "air 5 dB"}, "heard": "picked 3: 'Slow Latin; c again a subtle difference but once my ears latch on it's a lot brighter and nicer'", "expected": "see expected/listen-choirair.md", "reader": "wrong: no air expected (45 %), and a hissy sanctus at 5 dB. They took the most there was"},
+  {"file": "listen-are2/blind_3_words", "takes": {"1": "r now", "2": "no r", "3": "r as in her"}, "heard": "picked 3: 'Him the are - c and that was not a subtle difference. Much better!'", "expected": "see expected/listen-are2.md", "reader": "right (r as in her expected, 55 %)"},
+  {"file": "listen-final2/man/blind_1_man", "takes": {"1": "plugin now", "2": "everything picked"}, "heard": "picked 1: 'Him; a but b has a certain more openness to it that we might want to explore'", "expected": "see expected/listen-final2.md", "reader": "wrong: everything picked expected (85 %). Its last note was 5 dB down and 8 to 12 dB darker, because notes eased off too much"},
+  {"file": "listen-final2/woman/blind_2_woman", "takes": {"1": "plugin now", "2": "everything picked"}, "heard": "picked 1: 'Same for her'", "expected": "see expected/listen-final2.md", "reader": "wrong (85 %), for the same reason"},
+  {"file": "listen-final2/choir-words/blind_4_choir", "takes": {"1": "everything picked", "2": "plugin now"}, "heard": "picked 1: 'it's not a giant difference, usually isn't for choirs'. And: 'both have this odd O mouth shape sound in town'", "expected": "see expected/listen-final2.md", "reader": "right (75 %). The O in town was not foreseen"},
+  {"file": "listen-final2/aah/blind_4_aah", "takes": {"1": "everything picked", "2": "plugin now"}, "heard": "no pick: 'Slow choir ahh I'm having a very hard time picking up the difference'", "expected": "see expected/listen-final2.md", "reader": "wrong: the new one expected (65 %)"},
+  {"file": "listen-town/blind_4_choir", "takes": {"1": "open", "2": "now", "3": "like the singers"}, "heard": "'I think a and c has less of the issue but also maybe less of the o - listening again it might actually be how the towN is ended - too big mouth on the end? Makes like a hollow sound sort of?'", "expected": "see expected/listen-town.md", "reader": "right that the O is less in both new ones; the hollow n was not foreseen"},
+  {"file": "listen-hum/blind_4_choir", "takes": {"1": "n lets go, softer", "2": "n lets go like the singers", "3": "n as it was"}, "heard": "'I think I prefer something between b and c for town choir'", "expected": "see expected/listen-hum.md", "reader": "half right: like the singers expected (55 %), they want half of it"},
+  {"file": "listen-openhim/blind_1_man", "takes": {"1": "open, easing half", "2": "plugin now", "3": "open, no easing"}, "heard": "picked 1: 'Him again, a'", "expected": "see expected/listen-openhim.md", "reader": "wrong: no easing expected (70 %)"},
+  {"file": "listen-openhim/blind_2_woman", "takes": {"1": "plugin now", "2": "open, no easing", "3": "open, easing half"}, "heard": "picked 3: 'Her again; c'", "expected": "see expected/listen-openhim.md", "reader": "wrong: no easing expected (70 %)"},
+  {"file": "listen-latinair/blind_1_diva", "takes": {"1": "no air", "2": "air 5 dB", "3": "some air 2.5 dB"}, "heard": "picked 2: 'Diva b'", "expected": "see expected/listen-latinair.md", "reader": "wrong: 2.5 dB expected (45 %). Again the most there was"},
+  {"file": "listen-latinair/blind_2_women", "takes": {"1": "no air", "2": "some air 2.5 dB", "3": "air 5 dB"}, "heard": "no pick: 'I'm having a wildly hard time on village women too'", "expected": "see expected/listen-latinair.md", "reader": "wrong: some air expected (40 %)"},
+  {"file": "listen-fluke/blind_1_man", "takes": {"1": "plugin now", "2": "new"}, "heard": "picked 2: 'Him a new line; b'", "expected": "see expected/listen-fluke.md", "reader": "right: the new one expected (75 %). All four of four, on sentences nobody had tuned on"},
+  {"file": "listen-fluke/blind_2_man", "takes": {"1": "plugin now", "2": "new"}, "heard": "picked 2: 'Him another new line also b'", "expected": "see expected/listen-fluke.md", "reader": "right: the new one expected (75 %). All four of four, on sentences nobody had tuned on"},
+  {"file": "listen-fluke/blind_3_woman", "takes": {"1": "new", "2": "plugin now"}, "heard": "picked 1: 'Her a new line; a'", "expected": "see expected/listen-fluke.md", "reader": "right: the new one expected (75 %). All four of four, on sentences nobody had tuned on"},
+  {"file": "listen-fluke/blind_4_woman", "takes": {"1": "new", "2": "plugin now"}, "heard": "picked 1: 'Last her another new line also a'", "expected": "see expected/listen-fluke.md", "reader": "right: the new one expected (75 %). All four of four, on sentences nobody had tuned on"},
   {"file": "throng-climb/blind_1_him_moves", "takes": {"1": "movement", "2": "today"}, "heard": "picked 1: '1 a'", "expected": "see expected/throng-climb-earshot.md and throng-climb-thousandfold.md", "reader": "right: movement expected (70 %)"},
   {"file": "throng-climb/blind_2_her_moves", "takes": {"1": "today", "2": "movement"}, "heard": "picked 2: '2 B.'", "expected": "see expected/throng-climb-earshot.md and throng-climb-thousandfold.md", "reader": "right: movement expected (70 %)"},
   {"file": "throng-climb/blind_3_choir_moves", "takes": {"1": "today", "2": "movement"}, "heard": "picked 2 on second thoughts: '3 i seleced a but b is nicer BUT the vibrato feels too in sync still'", "expected": "see expected/throng-climb-earshot.md and throng-climb-thousandfold.md", "reader": "right: movement expected (55 %), with the doubt that swings which meet at a step sound like one voice. They heard exactly that. CORRECTION: twelve men, no women, by mistake, with the vibrato knob at 50 % where the choir preset has 40"},
@@ -278,6 +484,10 @@
   {"file": "throng-choir/blind_6_night", "takes": {"1": "her side pockets 7 mm deeper", "2": "her throat as before"}, "heard": "picked 2: '6:b'", "expected": "see expected/throng-choir-earshot.md and throng-choir.md", "reader": "no guess from Earshot, added later. The Thousandfold session expected as before for most of them"},
   {"file": "throng-choir/blind_7_dona", "takes": {"1": "her side pockets 7 mm deeper", "2": "her throat as before"}, "heard": "picked 2: '7:b'", "expected": "see expected/throng-choir-earshot.md and throng-choir.md", "reader": "no guess from Earshot, added later. The Thousandfold session expected as before for most of them"},
   {"file": "throng-choir/blind_8_gloria", "takes": {"1": "her side pockets 7 mm deeper", "2": "her throat as before"}, "heard": "picked 2: '8:b'", "expected": "see expected/throng-choir-earshot.md and throng-choir.md", "reader": "no guess from Earshot, added later. The Thousandfold session expected as before for most of them"},
-  {"file": "throng-choir/blind_9_verse", "takes": {"1": "her throat as before", "2": "her side pockets 7 mm deeper"}, "heard": "picked 1: '9:a'", "expected": "see expected/throng-choir-earshot.md and throng-choir.md", "reader": "no guess from Earshot, added later. The Thousandfold session expected as before for most of them"}
- ]
+  {"file": "throng-choir/blind_9_verse", "takes": {"1": "her throat as before", "2": "her side pockets 7 mm deeper"}, "heard": "picked 1: '9:a'", "expected": "see expected/throng-choir-earshot.md and throng-choir.md", "reader": "no guess from Earshot, added later. The Thousandfold session expected as before for most of them"},
+  {"file": "throng-body/blind_5_dona", "takes": {"1": "some body", "2": "more body", "3": "the clear one"}, "heard": "picked 2: '5:b'", "expected": "see expected/throng-body.md", "reader": "no guess from Earshot. The Thousandfold session was right (45 %)"},
+  {"file": "throng-body/blind_6_green", "takes": {"1": "the clear one", "2": "more body", "3": "some body"}, "heard": "picked 2: '6:b'", "expected": "see expected/throng-body.md", "reader": "no guess from Earshot. The Thousandfold session had some body first, more second"},
+  {"file": "throng-body/blind_7_gloria", "takes": {"1": "the clear one", "2": "more body", "3": "some body"}, "heard": "picked 1: '7:a this is the old voice I think. It's close on this one and shouldn't be a deciding choice.'", "expected": "see expected/throng-body.md", "reader": "no guess from Earshot. The clear one, and they named it. In a high line more body cost 1.1 dB at 2.6 to 5.2k"},
+  {"file": "throng-body/blind_8_verse", "takes": {"1": "some body", "2": "the clear one", "3": "more body"}, "heard": "picked 3: '8;c but it's really quite close as well.'", "expected": "see expected/throng-body.md", "reader": "no guess from Earshot. The Thousandfold session was right (40 %). A whole verse agreed with the short clips, but the difference was smaller there"}
+]
 }
