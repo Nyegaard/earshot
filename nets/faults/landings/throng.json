@@ -1,5 +1,5 @@
 {
- "about": "What landed in Throng after throng-climb, throng-choir and throng-body. Numbers of its engine (throng/Tune.h). \"together\" and the speeds of a choir were set by the Thousandfold session",
+ "about": "What landed in Throng after throng-climb, throng-choir, throng-body and throng-warm. Numbers of its engine (throng/Tune.h). \"together\" and the speeds of a choir were set by the Thousandfold session",
  "movement": {
   "carries": 1.0,
   "meets": 1.0,
@@ -72,6 +72,19 @@
   "herOe": -0.16,
   "herEh": -2.73,
   "herOh": -2.13
+ },
+ "her vowels": {
+  "about": "on top of her body, whose levels for e, i, u and o these replace. Her oh, a and i stay where they were",
+  "moveEx": 0,
+  "moveEy": 0.203,
+  "moveUx": -0.05,
+  "moveUy": 0.06,
+  "moveOx": 0,
+  "moveOy": 0,
+  "herE": -2.266,
+  "herI": 7.586,
+  "herU": -1.694,
+  "herO": 0.456
  },
  "throats": {
   "his": "narrow part 2.6 mm on each side and 34 mm long, side pockets spared",

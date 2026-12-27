@@ -47,6 +47,7 @@ feeling for size, not as limits. Add a line after every listening round.
 | "clarity", "crispness", and "a hint of more body in the less bright ones", about a woman's sung vowels | clarity: 3 to 6 dB more at 2.6-5.2k. Body: only .3 to .7 dB more at 150-350 Hz, equally loud | the clear one picked in five of five, but "there is no universe where I wouldn't want the mix of both" (`throng-choir` 5 to 9, Throng, side pockets of the throat 7 mm deeper or not) |
 | "I want the clarity of the one and the body of the other", then more body picked in three of four | a woman's sung vowels from folds that close more gently | 1.9 dB more at 100-350 Hz with 2.6-5.2k as it was. Real women have less down there than the voice they liked: this is a taste, not a fault that was mended (`throng-body`, Throng) |
 | "I can tell there's a difference but I can't pick a favorite" | her eh, oh and oo in other places, or a bell at 1.22 kHz on every vowel | over a song the bell gave 1.3 to 1.8 dB at 1 to 1.5k, the mouth .2 to .9 there and up to 4 at 1.5 to 2k; 4 to 7 dB on a single eh or oo (`throng-warm`, Throng) |
+| "at the very end of 6 her voice trails out with the hint of a breath - that is eerily realistic. It's like amazingly good", about all takes | a woman's last note let go: the push falls while the folds drift .35 mm apart | at 2.5 to 9 kHz the part that isn't tone goes from about a quarter to 88 % in the last fifth of a second (`throng-warm` 6, measured by the Thousandfold session) |
 
 **What follows from it**
 

@@ -157,6 +157,10 @@ on the pitch they sang. A third of them (whole songs and one singer) are kept as
 - They also heard that one choir take was louder. True: `round.py` evened the loudest moment and not the whole take, so today's choir was .6 dB louder and today's man .6 dB quieter than the pick. Mended. For her it was
   within .1 dB, and in the choir they took the quieter one.
 
+**Is the letter there?** (`letters.py`) A phoneme recogniser without a dictionary, asked which of 24 consonants, or none, fits best between two vowels. On the real singers of Larynx (113 to 353 Hz, 1,682 places) it hears m, h, f, n and y right in 97 to 100 %,
+k, g and l in 96 to 98, s 87 (else z), p 80 (else b), and t 46: singers make that one an r or a d between vowels. Where people sing one plain vowel from note to note it imagines a consonant in 5 %, mostly an h. It is a guard and not a guide: how sure it is
+was at chance about which consonant the listener likes. Not tried above 353 Hz.
+
 In order: `prepare.py`, `climb.py`, `earns.py`, `kept.py`, `swap.py`; `where.py` says what they need. `../round.py` makes a blind round of any takes. What landed: `landings/voice.json`, `voice-ring.json`.
 
 ### A whole phrase
@@ -228,7 +232,8 @@ In order: `cut.py`, `people.py`, `panel.py`, `ears.py`, `feel.py` (every number 
   starts, not where it has to end. What landed: `landings/throng.json`.
 - **An average over vowels hides the fault** (`places.py`, `throng-warm`). "Her voice is 3 dB too weak at 1 to 1.5k" was true of none of them: eh and oo lacked 8 and 11 dB, oh 5, ee nothing, and ah had too much. Moving eh, oh and oo on the
   vowel chart brought each nearer to the women (7.05 to 6.48, 6.86 to 6.55, 7.98 to 7.45 dB over third octaves), and her eh is now taken for an eh (.41 to .69, women .59) and no longer for an ee. Going further was no nearer, and eh and oh got duller. The
-  listener heard a difference, had no favourite, and said that then the nearest to real singers should win. Her oh is heard as an oh a little less often (.47 to .37), and her ah (.36, women .78) is the largest gap left.
+  listener heard a difference, had no favourite, and said that then the nearest to real singers should win. The oh that moved was heard as an oh less often (.47 to .37), so her oh stayed.
+  What landed: right vowel .51 to .56 over all five, 1.2 to 2.7 dB less at 100 to 350 Hz on oo and eh, clarity as it was. Her ah (.36, women .78) is the largest gap left.
 
 ## Recordings for a net of our own
 
