@@ -21,6 +21,7 @@ feeling for size, not as limits. Add a line after every listening round.
 | "both like good icecream and both make b sound a lot worse" (one voice), and the same take picked for her and for a slow Latin choir | a voice whose first two resonances in a vowel are much narrower, that swells more within a note and has 4 dB more breath in it | SIZE 8 and 9 % (him, her), 3 % (choir); 1 to 2 dB more at 1 to 2k and 1 to 4 dB less at 2.5 to 8k. The same with 3 to 6 dB more ring on top was good too, but not the pick (`climb-3`) |
 | "sounds better all in all", after going back and forth a lot; the same take picked for her | a held note that starts at its height and eases off by 2 to 3 dB instead of growing, and vowels closer together in brightness | SIZE 8 % (him), 7 % (her) (`climb-4`) |
 | "took like 30 listens. It's very close but once you notice it's nicer and worth doing" | a choir whose dark vowels (go, you, her, long) have 3 to 7 dB more above 1.1k; with the bright ones (and, night) taken down as well it was not the pick | SIZE .8 %, at most 5 % at one moment (`climb-4-choir`) |
+| "maybe it should be between b and c", and then the exact middle picked from three | s, t and f 3 dB louder (b); everything above 4.5k 5 dB louder, vowels too (c) | the middle: vowels +2.5 dB above 4.5k, s t f +4 dB (`climb-5-words`, `listen-between`). "Between" meant just that |
 
 **What follows from it**
 

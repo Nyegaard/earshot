@@ -178,6 +178,9 @@ between songs that it was thrown out.
 **The blind round** (`climb-4`): one voice, him and her: today, eases, eases and vowels. The last one picked both times ("sounds better all in all"), with a wish for "a touch more crisp at the top". The choir, vowels only: the dark
 ones brighter was picked, and taking the bright ones down as well was not. "This took like 30 listens. It's very close but once you notice it's nicer and worth doing." So one voice and a choir get different numbers.
 
+**"A touch more crisp"** (`climb-5-words`, and two rounds of the Evensong session): ring alone was not it. Consonants as loud as real singers' was not it either. The middle between those consonants and 5 dB more above 4.5 kHz was picked. The
+first test line had almost no s or t in it ("go and tell her"), so it could not have told: look whether a line contains the sound a change is about.
+
 The patch that carried this into the engine had two mistakes that no clip showed: the first key of a chord could be taken for a line of its own, and the extra singers behind each part had none of the new brightness. They came
 out only when the choir was sung with every other setting that shares a key among people. Try those before calling an engine change done.
 
