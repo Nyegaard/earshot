@@ -175,7 +175,13 @@ ours on the same words and notes. Neither the microphone nor the singer's own co
 Two mistakes of my own, for whoever fits something like this: turning all vowels up at once does nothing against the phrase's own mean, so half of them have to go down; and what people do after a note has ended differed so much
 between songs that it was thrown out.
 
-`climb-4` asks the listener about both. In order: `follows.py`, `shape.py fit`, `colour.py fit`, `takes.py` (any takes, on songs kept aside). What landed: `landings/phrase.json`, `vowels.json`.
+**The blind round** (`climb-4`): one voice, him and her: today, eases, eases and vowels. The last one picked both times ("sounds better all in all"), with a wish for "a touch more crisp at the top". The choir, vowels only: the dark
+ones brighter was picked, and taking the bright ones down as well was not. "This took like 30 listens. It's very close but once you notice it's nicer and worth doing." So one voice and a choir get different numbers.
+
+The patch that carried this into the engine had two mistakes that no clip showed: the first key of a chord could be taken for a line of its own, and the extra singers behind each part had none of the new brightness. They came
+out only when the choir was sung with every other setting that shares a key among people. Try those before calling an engine change done.
+
+In order: `follows.py`, `shape.py fit`, `colour.py fit`, `takes.py` (any takes, on songs kept aside). What landed: `landings/phrase.json`, `vowels.json`.
 
 ## Recordings for a net of our own
 

@@ -259,6 +259,9 @@
    "heard": "'Slow Latin first picked c but I think b is the one, I think b is 1-2db lower and that fooled me first'. 2 picked",
    "expected": "today (40 %); see expected/climb-3.md",
    "reader": "wrong: the climbed voice holds in a choir too. They were right about the loudness: today was .6 dB louder, and they took the quieter one"
-  }
+  },
+  {"file": "climb-4/blind_1_him", "takes": {"1": "eases", "2": "today", "3": "eases and vowels"}, "heard": "'Him a line > c, I went a lot back of forth here. But it sounds better all in all, perhapsnit could use a touch more crisp at the top to open it somehow'. 3 picked", "expected": "eases and vowels (45 %); see expected/climb-4.md", "reader": "right"},
+  {"file": "climb-4/blind_2_her", "takes": {"1": "eases and vowels", "2": "eases", "3": "today"}, "heard": "'Her a, same feedback on some crisp would be nice'. 1 picked", "expected": "eases and vowels (45 %); see expected/climb-4.md", "reader": "right. They had been told by then what they had picked for him, though not which letter it was here, so this counts for less"},
+  {"file": "climb-4-choir/blind_3_choir", "takes": {"1": "all vowels", "2": "dark vowels", "3": "today"}, "heard": "'Choir I went b but this took like 30 listens. It's very close but once you notice it's nicer and worth doing.' 2 picked", "expected": "can't tell (40 %), dark vowels (35 %); see expected/climb-4.md", "reader": "half: hard to tell, as expected, but told apart in the end, and the second guess was the pick. They knew what both solo picks were, not which letter was which"}
  ]
 }

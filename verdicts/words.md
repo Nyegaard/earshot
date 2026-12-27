@@ -19,6 +19,8 @@ feeling for size, not as limits. Add a line after every listening round.
 | "just a smudge too silent", "a tiiiiny more clarity on the t", about the take they liked best | a choir's t between two vowels ("mater") | 1.5 to 2 dB less above 1.5k than in the other two takes. It is the breath right after the t: more of that gives clarity without a click, a longer puff brings the click back, and a louder t changes nothing (`climb-1`). Blind they then took 2.5 dB more in one clip and 1.2 dB more in the other, never none (`climb-2`) |
 | no difference heard | a tone 5 dB brighter for two seconds at a time | 2.7% of all loudness: ten times the t they found "by far" better (`listen-net`, net_1) |
 | "both like good icecream and both make b sound a lot worse" (one voice), and the same take picked for her and for a slow Latin choir | a voice whose first two resonances in a vowel are much narrower, that swells more within a note and has 4 dB more breath in it | SIZE 8 and 9 % (him, her), 3 % (choir); 1 to 2 dB more at 1 to 2k and 1 to 4 dB less at 2.5 to 8k. The same with 3 to 6 dB more ring on top was good too, but not the pick (`climb-3`) |
+| "sounds better all in all", after going back and forth a lot; the same take picked for her | a held note that starts at its height and eases off by 2 to 3 dB instead of growing, and vowels closer together in brightness | SIZE 8 % (him), 7 % (her) (`climb-4`) |
+| "took like 30 listens. It's very close but once you notice it's nicer and worth doing" | a choir whose dark vowels (go, you, her, long) have 3 to 7 dB more above 1.1k; with the bright ones (and, night) taken down as well it was not the pick | SIZE .8 %, at most 5 % at one moment (`climb-4-choir`) |
 
 **What follows from it**
 
