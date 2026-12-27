@@ -161,6 +161,9 @@ on the pitch they sang. A third of them (whole songs and one singer) are kept as
 k, g and l in 96 to 98, s 87 (else z), p 80 (else b), and t 46: singers make that one an r or a d between vowels. Where people sing one plain vowel from note to note it imagines a consonant in 5 %, mostly an h. It is a guard and not a guide: how sure it is
 was at chance about which consonant the listener likes. Not tried above 353 Hz.
 
+**How do people sing it?** (`targets.py`, numbers in `targets.tsv`) The same places, measured: how long the way in, the letter and the way out are, how deep it dips in six bands, how long a stop is silent, how loud its burst is and when the voice is back, where a
+hiss lies. By man, woman and singer. Two men and two women, so a man's number is mostly one man's: look at the single singers, they differ by more than the sexes do (s strongest at 5.9 kHz in one man, 9.2 in the other).
+
 In order: `prepare.py`, `climb.py`, `earns.py`, `kept.py`, `swap.py`; `where.py` says what they need. `../round.py` makes a blind round of any takes. What landed: `landings/voice.json`, `voice-ring.json`.
 
 ### A whole phrase
