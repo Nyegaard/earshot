@@ -22,3 +22,5 @@ The held note was not a clip of its own; her line in part 1 is two long notes. T
 
 Movement picked for him, her and the choir (expected, all three), for the choir with "the vibrato feels too in sync still". Ring for him (expected), tone for her (expected), ring for the choir (I had expected tone).
 The doubt about the choir was the right one. What I didn't see coming: her side pockets lost although they measured closest to people.
+
+Correction, found after the picks: the two choir clips were sung by men only, with the vibrato at 50 % instead of 40. So the choir's pick says nothing about her throat.
