@@ -186,6 +186,27 @@ out only when the choir was sung with every other setting that shares a key amon
 
 In order: `follows.py`, `shape.py fit`, `colour.py fit`, `takes.py` (any takes, on songs kept aside). What landed: `landings/phrase.json`, `vowels.json`.
 
+### Vowels only: singing without words
+
+`faults/sung/`: the same idea for Throng, an instrument that sings vowels through computed throats and has no words. So the fault net has nothing to say here, and the judge is mostly a
+table of plain measurements: 1,304 lines by VocalSet's 20 singers (CC BY, cut by the notes in Annotated VocalSet), each sung again by ours, once on the singer's own pitch curve and once from the notes alone. Four singers are kept aside.
+How it moves (drift, how a note begins, vibrato across a step) is fitted apart from how it sounds (vowels, folds, throat). What went wrong on the way:
+
+- **Short notes can't show a steady vibrato.** People's looked uneven (.42 against our .95) and a whole fit was built on that. On long notes theirs is .95 (women) and .89 (men). That fit was thrown away.
+- **Steadiness goes with vibrato.** Jitter, shimmer and flutter are three to ten times larger in a singer with deep vibrato than in one without. Compared with all singers together, ours looked far too steady; compared at
+  the same depth of vibrato, it nearly passes. `people.py` now answers for the depth ours has.
+- **A small room explains a dip.** Real notes seem to dip and to have noise between their overtones at every step. Most of it is the room they were sung in, so ours is measured in one too.
+- **Two judges at chance were found by asking first** (`exam.py`): a probe that names vowels got 7 of 12 old picks about throats, the measured table 22 of 56. They guard, they don't steer.
+- **Fewer numbers did better.** The tone fit turned 18 numbers. Seven of them alone were nearly as good on the singers it was fitted to and far better on the men kept aside. Choosing the seven used those men up as a test, so the
+  blind round is the only fresh one left.
+- **A band that no number moves means that something is missing.** Men drop 16 dB just above the ring at 2.4 to 3.2k, ours did not drop at all, whatever was turned. It was the two small pockets beside the larynx: the scans had them,
+  but narrowing the throat had pressed them shut. And the ring sat too high because the narrow part was too short, not too wide.
+- **Try one number against six.** Six numbers of the folds were fitted for the ring. One of them, how far they stay open at the back, did nearly all of it, and the other five cost him his vowels.
+- **Two runs must not share a folder.** A check that ran beside the end of a fit read half of the other's files. The numbers looked fine.
+
+In order: `cut.py`, `people.py`, `panel.py`, `ears.py`, `feel.py` (every number alone), `effects.py`, `solve.py` (all together), `earns.py`, `compare.py`, `ring.py`, `ringfit.py`, `levels.py`. The singer is any program that takes
+`lines.tsv` and `jobs.tsv`, named in `SUNG_EXE`. The blind round is still to come.
+
 ## Recordings for a net of our own
 
 | What | How much | Licence |
