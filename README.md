@@ -12,7 +12,30 @@ pip install git+https://github.com/Nyegaard/earshot
 hear old.wav new.wav
 ```
 
-Or clone it, `pip install numpy scipy soundfile soxr` (and `matplotlib` for pictures), and start it from the folder:
+## What you get
+
+Two takes of a short tune. In the new one a click has crept into the second note, and the third note has become duller. Part of what `hear old.wav new.wav` says:
+
+```
+SUDDEN (loudness that arrives at once in only one of them, sones: A / B)
+    1.420  0.1 / 6.6
+
+WHERE (share of all that differs)
+   98%   -9.4dB  2.5-6k Hz  over a longer stretch, x1, 844ms each: 1.96
+    2%  +14.6dB   6-17k Hz  in a note, x1, 28ms each: 1.42
+
+  notes x3: pitch, start and level the same
+      1.89 G4 1030ms: colour +0 +0 +1 -2 -4 -7 -10 -13
+```
+
+The click is at 1.42 seconds. The G4 that starts at 1.89 has the same pitch and level, but loses more and more towards the top: the eight colours go from the lowest band to the highest.
+A model that reads this can go and look in the code for both. `python tests/example.py` in a clone writes these two files, to try it yourself.
+
+If you use it for something, an issue saying what it got right or wrong is very welcome.
+
+## Starting it
+
+Installed as above, the command is `hear`. Or clone the repository, `pip install numpy scipy soundfile soxr` (and `matplotlib` for pictures), and start it from the folder:
 
 ```
 ./hear song.wav                          what is in it
