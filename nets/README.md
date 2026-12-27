@@ -204,7 +204,7 @@ How it moves (drift, how a note begins, vibrato across a step) is fitted apart f
 - **Try one number against six.** Six numbers of the folds were fitted for the ring. One of them, how far they stay open at the back, did nearly all of it, and the other five cost him his vowels.
 - **Two runs must not share a folder.** A check that ran beside the end of a fit read half of the other's files. The numbers looked fine.
 
-In order: `cut.py`, `people.py`, `panel.py`, `ears.py`, `feel.py` (every number alone), `effects.py`, `solve.py` (all together), `earns.py`, `compare.py`, `ring.py`, `ringfit.py`, `levels.py`. The singer is any program that takes
+In order: `cut.py`, `people.py`, `panel.py`, `ears.py`, `feel.py` (every number alone), `effects.py`, `solve.py` (all together), `earns.py`, `compare.py`, `ring.py`, `ringfit.py`, `levels.py`, `places.py` (whole sets of numbers, vowel by vowel). The singer is any program that takes
 `lines.tsv` and `jobs.tsv`, named in `SUNG_EXE`.
 
 **The blind round** (`throng-climb`), in two parts so that every pick answers one question:
@@ -226,6 +226,9 @@ In order: `cut.py`, `people.py`, `panel.py`, `ears.py`, `feel.py` (every number 
   from before the climb.
 - **So she got both** (`throng-body`): gentler folds with 1.9 dB more at the bottom and the same clarity, picked in three of four. That moved her a little away from the measured women, who have less down there. People are where a climb
   starts, not where it has to end. What landed: `landings/throng.json`.
+- **An average over vowels hides the fault** (`places.py`, `throng-warm`). "Her voice is 3 dB too weak at 1 to 1.5k" was true of none of them: eh and oo lacked 8 and 11 dB, oh 5, ee nothing, and ah had too much. Moving eh, oh and oo on the
+  vowel chart brought each nearer to the women (7.05 to 6.48, 6.86 to 6.55, 7.98 to 7.45 dB over third octaves), and her eh is now taken for an eh (.41 to .69, women .59) and no longer for an ee. Going further was no nearer, and eh and oh got duller. The
+  listener heard a difference, had no favourite, and said that then the nearest to real singers should win. Her oh is heard as an oh a little less often (.47 to .37), and her ah (.36, women .78) is the largest gap left.
 
 ## Recordings for a net of our own
 

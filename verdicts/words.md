@@ -46,6 +46,7 @@ feeling for size, not as limits. Add a line after every listening round.
 | "nicer BUT the vibrato feels too in sync still" | twelve men (no women, by mistake), vibrato at 50 %, that runs on through tied notes | four on one key still swing 16 cents together, against 10 in the take before. In a real choir one singer swings about 12 cents, a soloist 55 (men) to 80 (women), and four together 10 (`throng-climb`, `nets/faults/sung/together.py`) |
 | "clarity", "crispness", and "a hint of more body in the less bright ones", about a woman's sung vowels | clarity: 3 to 6 dB more at 2.6-5.2k. Body: only .3 to .7 dB more at 150-350 Hz, equally loud | the clear one picked in five of five, but "there is no universe where I wouldn't want the mix of both" (`throng-choir` 5 to 9, Throng, side pockets of the throat 7 mm deeper or not) |
 | "I want the clarity of the one and the body of the other", then more body picked in three of four | a woman's sung vowels from folds that close more gently | 1.9 dB more at 100-350 Hz with 2.6-5.2k as it was. Real women have less down there than the voice they liked: this is a taste, not a fault that was mended (`throng-body`, Throng) |
+| "I can tell there's a difference but I can't pick a favorite" | her eh, oh and oo in other places, or a bell at 1.22 kHz on every vowel | over a song the bell gave 1.3 to 1.8 dB at 1 to 1.5k, the mouth .2 to .9 there and up to 4 at 1.5 to 2k; 4 to 7 dB on a single eh or oo (`throng-warm`, Throng) |
 
 **What follows from it**
 
@@ -64,3 +65,4 @@ feeling for size, not as limits. Add a line after every listening round.
 - **Look at the last note by itself.** A take can be better all through a line and lose on how it ends. An average over the clip does not show it (`listen-final2`).
 - A pick that matters is worth checking on sentences nobody tuned on. The user asked for that; it held four of four (`listen-fluke`).
 - In a choir, and on one held vowel, they often hear no difference where one voice on words shows it at once.
+- **When they have no favourite, nearest to real singers wins.** Their own rule, from `throng-warm`: "we should aim for what's most similar to reality". It is for ties. Where they did pick, the pick stands, also against the measure (`throng-body`).
