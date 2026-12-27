@@ -61,3 +61,5 @@ If movement loses for him, the likely reason is the soft start of every note: he
 | Choir, sounds | ring | right (40%) |
 
 Twice they changed their mind after picking quickly. The second thought is what counts here.
+
+Correction the same evening: clips 3 and 6 were men only (my scores started from the preset "One man"). His ring won clip 6; her pockets were not in it.

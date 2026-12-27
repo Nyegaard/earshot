@@ -220,6 +220,10 @@ In order: `cut.py`, `people.py`, `panel.py`, `ears.py`, `feel.py` (every number 
 - **A soloist's vibrato is not a chorister's.** Everything was fitted on soloists. `together.py` asks the Choral Singing Dataset (16 singers with a microphone each; CC BY-NC, so it is only measured, never trained on): the middle singer swings 12
   cents, most of them 9 to 16, the deepest 30, where the middle soloist of VocalSet swings 55 (men) to 80 (women) in a line. And everybody swings on their own: four of them together keep .56 of one singer's swing, where chance alone gives .50, and only a little more
   right after a step (.60). It is one amateur choir and three slow pieces.
+- **And then the ears wanted the soloist's vibrato** (`throng-choir`, men and women). Full, less and least depth were there, and full was picked in both clips, though real choristers swing less. The complaint about sync had been about
+  twelve men with a deeper vibrato, and it did not come back. So the measure explained the complaint and was wrong about the cure.
+- **Body and clarity are two things.** Her voice with the deeper pockets lost again, five of five, for its missing 3 to 6 dB at 2.6 to 5.2k. But they heard "a hint of more body" in it: half a dB at 150 to 350 Hz. The new voices beat the plugin
+  from before the climb.
 
 ## Recordings for a net of our own
 

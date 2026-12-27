@@ -24,6 +24,7 @@ feeling for size, not as limits. Add a line after every listening round.
 | "maybe it should be between b and c", and then the exact middle picked from three | s, t and f 3 dB louder (b); everything above 4.5k 5 dB louder, vowels too (c) | the middle: vowels +2.5 dB above 4.5k, s t f +4 dB (`climb-5-words`, `listen-between`). "Between" meant just that |
 | "it has a new clarity that is awesome", on second thoughts, one man | his folds closing further back (gap .06 mm instead of .16) and the narrow part of his throat longer | 6.5 dB more at 2.5-6k nearly all the time, SIZE 7 %. Taken for a choir of sixteen men too. Her take with 5 dB less at 2.5-6k was not the pick (`throng-climb`, Throng) |
 | "nicer BUT the vibrato feels too in sync still" | twelve men (no women, by mistake), vibrato at 50 %, that runs on through tied notes | four on one key still swing 16 cents together, against 10 in the take before. In a real choir one singer swings about 12 cents, a soloist 55 (men) to 80 (women), and four together 10 (`throng-climb`, `nets/faults/sung/together.py`) |
+| "clarity", "crispness", and "a hint of more body in the less bright ones", about a woman's sung vowels | clarity: 3 to 6 dB more at 2.6-5.2k. Body: only .3 to .7 dB more at 150-350 Hz, equally loud | the clear one picked in five of five, but "there is no universe where I wouldn't want the mix of both" (`throng-choir` 5 to 9, Throng, side pockets of the throat 7 mm deeper or not) |
 
 **What follows from it**
 
